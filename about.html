@@ -1,0 +1,292 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Our Story | Everything by V | Women's Fashion, Ruiru Nairobi</title>
+  
+  <meta name="description" content="Meet V, the passionate fashion designer behind Everything by V. Discover her journey creating elegant, affordable women's dresses from Ruiru, Nairobi.">
+  <meta name="keywords" content="Everything by V story, fashion designer Ruiru, women dresses Nairobi, Ankara designer Kenya">
+  <meta name="author" content="Everything by V">
+  
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://everythingbyv.com/about.html">
+  <meta property="og:title" content="Our Story | Everything by V">
+  <meta property="og:description" content="The woman behind the brand. Learn about V's passion for fashion, her design philosophy, and her commitment to quality and affordability.">
+  <meta property="og:image" content="assets/images/owner_styling.png">
+
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><circle cx='50' cy='50' r='46' fill='none' stroke='%23D4AF37' stroke-width='2'/><circle cx='50' cy='50' r='28' fill='%23F9D9E7'/><text x='35' y='58' font-family='serif' font-weight='700' font-size='28' fill='%23E0559E'>E</text><text x='50' y='66' font-family='serif' font-style='italic' font-weight='500' font-size='26' fill='%23D4AF37'>V</text></svg>">
+
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+  <!-- Sticky Header -->
+  <header>
+    <div class="container header-container">
+      <a href="index.html" class="logo">
+        <svg viewBox="0 0 100 100" class="logo-monogram-svg" xmlns="http://www.w3.org/2000/svg">
+          <circle cx="50" cy="50" r="46" fill="none" stroke="hsl(47, 65%, 53%)" stroke-width="1.5" />
+          <g stroke="hsl(47, 65%, 53%)" stroke-width="0.8" opacity="0.4">
+            <line x1="50" y1="4" x2="50" y2="96" />
+            <line x1="4" y1="50" x2="96" y2="50" />
+            <line x1="17.5" y1="17.5" x2="82.5" y2="82.5" />
+            <line x1="17.5" y1="82.5" x2="82.5" y2="17.5" />
+          </g>
+          <circle cx="50" cy="50" r="28" fill="#ffffff" />
+          <text x="34" y="58" font-family="'Playfair Display', serif" font-weight="700" font-size="28" fill="hsl(329, 71%, 61%)">E</text>
+          <text x="49" y="66" font-family="'Playfair Display', serif" font-style="italic" font-weight="500" font-size="26" fill="hsl(47, 65%, 53%)">V</text>
+        </svg>
+        <div class="logo-text">
+          <span class="logo-wordmark">Everything_by_v</span>
+          <span class="logo-tagline">Elegance, Delivered</span>
+        </div>
+      </a>
+      <nav aria-label="Desktop Navigation">
+        <ul class="nav-menu">
+          <li><a href="index.html" class="nav-link">Home</a></li>
+          <li><a href="shop.html" class="nav-link">Shop Catalog</a></li>
+          <li><a href="about.html" class="nav-link active">Our Story</a></li>
+          <li><a href="contact.html" class="nav-link">Contact</a></li>
+        </ul>
+      </nav>
+      <div class="header-actions">
+        <button class="action-btn" id="wishlistBtn" aria-label="View Wishlist">
+          <i class="fa-regular fa-heart" style="font-size: 1.25rem;"></i>
+          <span class="action-badge">0</span>
+        </button>
+        <button class="action-btn menu-toggle" aria-label="Toggle Mobile Menu">
+          <i class="fa-solid fa-bars"></i>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile Navigation Drawer -->
+  <aside class="mobile-drawer" id="mobileDrawer">
+    <div class="drawer-close" aria-label="Close Mobile Menu">&times;</div>
+    <nav aria-label="Mobile Navigation">
+      <ul class="drawer-menu">
+        <li><a href="index.html" class="drawer-link">Home</a></li>
+        <li><a href="shop.html" class="drawer-link">Shop Catalog</a></li>
+        <li><a href="about.html" class="drawer-link active">Our Story</a></li>
+        <li><a href="contact.html" class="drawer-link">Contact</a></li>
+      </ul>
+    </nav>
+    <div class="drawer-footer">
+      <p>📍 Ruiru, Nairobi</p>
+      <p>📞 +254 794 675 397</p>
+      <div class="drawer-socials">
+        <a href="https://instagram.com/everything_by_v" target="_blank" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+        <a href="https://wa.me/254794675397" target="_blank" aria-label="WhatsApp"><i class="fa-brands fa-whatsapp"></i></a>
+      </div>
+    </div>
+  </aside>
+
+  <!-- Wishlist Side Drawer -->
+  <aside class="wishlist-drawer" id="wishlistDrawer">
+    <div class="wishlist-header">
+      <h2 class="wishlist-title">
+        <i class="fa-solid fa-heart" style="color: var(--color-primary);"></i>
+        <span>My Wishlist</span>
+      </h2>
+      <div class="wishlist-close" aria-label="Close Wishlist">&times;</div>
+    </div>
+    <div class="wishlist-items" id="wishlistItems"></div>
+    <div class="wishlist-footer">
+      <div class="wishlist-total">
+        <span>Subtotal:</span>
+        <span class="wishlist-total-price" id="wishlistTotalPrice">KES 0</span>
+      </div>
+      <p style="font-size: 0.75rem; color: var(--color-text-muted); text-align: center;">Ask about size tailoring options and fabric availability.</p>
+      <button class="btn btn-whatsapp" onclick="inquireWishlistWhatsApp()">
+        <i class="fa-brands fa-whatsapp" style="font-size:1.2rem;"></i>
+        <span>Order Wishlist on WhatsApp</span>
+      </button>
+    </div>
+  </aside>
+  <div class="drawer-overlay" id="drawerOverlay"></div>
+
+  <!-- Page Hero Banner -->
+  <section style="background-color: var(--color-white); padding: 60px 0 30px 0;">
+    <div class="container">
+      <div class="section-header" style="margin-bottom: 0;">
+        <span class="section-subtitle">Behind The Brand</span>
+        <h1 class="section-title" style="font-size: 2.8rem;">Our Story</h1>
+        <p class="section-desc">Every stitch tells a story. Every dress carries a vision of beauty, confidence, and unapologetic femininity.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Sunburst Divider -->
+  <div class="container">
+    <div class="sunburst-divider" style="margin:30px 0 50px;">
+      <div class="sunburst-line"></div>
+      <svg class="sunburst-motif" viewBox="0 0 24 24" fill="currentColor" xmlns="http://www.w3.org/2000/svg">
+        <path d="M12 0c.28 0 .5.22.5.5v3c0 .28-.22.5-.5.5s-.5-.22-.5-.5v-3c0-.28.22-.5.5-.5zm0 20c.28 0 .5.22.5.5v3c0 .28-.22.5-.5.5s-.5-.22-.5-.5v-3c0-.28.22-.5.5-.5zm12-8c0 .28-.22.5-.5.5h-3c-.28 0-.5-.22-.5-.5s.22-.5.5-.5h3c.28 0 .5.22.5.5zM4 12c0 .28-.22.5-.5.5h-3c-.28 0-.5-.22-.5-.5s.22-.5.5-.5h3c.28 0 .5.22.5.5z"/>
+      </svg>
+      <div class="sunburst-line"></div>
+    </div>
+  </div>
+
+  <!-- About Content Grid -->
+  <section class="section" style="padding-top: 0;">
+    <div class="container">
+      <div class="about-grid">
+        <!-- Image Column -->
+        <div class="about-image-wrapper">
+          <div class="about-decor-circle"></div>
+          <div class="about-image-frame">
+            <img src="assets/images/owner_styling.png" alt="V, the founder and fashion designer behind Everything by V, styling a dress in her Ruiru boutique workshop">
+          </div>
+        </div>
+
+        <!-- Story Column -->
+        <div class="about-story">
+          <h2 style="font-size: 1.8rem; color: var(--color-text);">Meet V — The Heart Behind Every Stitch</h2>
+          
+          <p>
+            What started as a small passion project in a Nairobi apartment has grown into a vibrant, women-led fashion micro-business that today serves customers across Kenya and beyond. 
+            Everything by V was born from a simple but powerful belief: that every woman deserves to feel beautiful, confident, and perfectly dressed — without breaking the bank.
+          </p>
+          
+          <blockquote class="about-quote">
+            "I don't just make dresses. I create moments — that feeling when you put something on and immediately know you look stunning."
+          </blockquote>
+          
+          <p>
+            V fell in love with fashion as a young girl, inspired by the bold Ankara prints she'd see at family celebrations, the elegant silhouettes in old Nairobi boutiques, and the fierce confidence of women who dressed with intention.
+            After years of studying design, sourcing premium fabrics from across East and West Africa, and perfecting her craft, she launched 
+            <strong>Everything by V</strong> — a boutique experience delivered through WhatsApp and Instagram.
+          </p>
+          
+          <p>
+            Today, every dress is either carefully curated from premium ready-to-wear collections or custom-tailored to your exact measurements.
+            V personally consults with each customer, helps select the right fabric, adjusts the perfect fit, and ensures each piece is delivered with love.
+            Operating from <strong>Ruiru, Nairobi</strong>, orders are easily collected from our trusted <strong>Pickup Mtaani CS</strong> partner or delivered nationwide.
+          </p>
+
+          <div class="btn-group" style="margin-top:10px;">
+            <a href="shop.html" class="btn btn-primary">
+              <span>Browse The Catalog</span>
+              <i class="fa-solid fa-arrow-right"></i>
+            </a>
+            <a href="https://wa.me/254794675397?text=Hi%20V!%20🌸%20I%20just%20read%20your%20story%20and%20I%27d%20love%20to%20chat%20about%20getting%20a%20custom%20dress!" target="_blank" class="btn btn-secondary">
+              <i class="fa-brands fa-whatsapp" style="color:#25D366; font-size:1.15rem;"></i>
+              <span>Chat With V</span>
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Brand Values Grid -->
+      <div class="values-grid">
+        <div class="value-card">
+          <div class="value-icon"><i class="fa-solid fa-heart-pulse"></i></div>
+          <h3 class="value-title">Quality Above All</h3>
+          <p class="value-desc">We source only premium fabrics — African wax cotton, liquid satin, stretch crepe, and breathable chiffon — so every dress looks and feels luxurious.</p>
+        </div>
+        <div class="value-card">
+          <div class="value-icon"><i class="fa-solid fa-hand-holding-heart"></i></div>
+          <h3 class="value-title">Affordable Elegance</h3>
+          <p class="value-desc">High fashion shouldn't come with a high price tag. We keep our prices accessible so every woman can experience the joy of an exquisitely crafted dress.</p>
+        </div>
+        <div class="value-card">
+          <div class="value-icon"><i class="fa-solid fa-headset"></i></div>
+          <h3 class="value-title">Personal Customer Care</h3>
+          <p class="value-desc">No chatbots, no forms, no waiting. You chat directly with V on WhatsApp, get styling advice, discuss customizations, and track your order — all in one conversation.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Newsletter Signup -->
+  <section class="container" style="margin-bottom: 80px;">
+    <div class="broadcast-banner">
+      <div class="broadcast-content">
+        <h2 class="broadcast-title">Stay in the Loop</h2>
+        <p class="broadcast-desc">Be the first to see new fabric arrivals, limited collections, and exclusive discounts. Join our WhatsApp VIP broadcast — we only send 1-2 curated updates per month.</p>
+      </div>
+      <form class="broadcast-form" id="broadcastForm">
+        <input type="tel" class="broadcast-input" placeholder="Enter WhatsApp Number (e.g. 0712345678)" required>
+        <button type="submit" class="btn btn-primary" style="padding:14px 24px;">Subscribe</button>
+      </form>
+    </div>
+  </section>
+
+  <!-- Floating WhatsApp -->
+  <a href="https://wa.me/254794675397?text=Hi%20V!%20🌸%20I%20visited%20your%20website%20and%20would%20love%20to%20know%20more%20about%20your%20dress%20catalog." target="_blank" class="whatsapp-float" aria-label="Chat on WhatsApp">
+    <i class="fa-brands fa-whatsapp" style="font-size: 2rem;"></i>
+    <div class="whatsapp-float-pulse"></div>
+    <span class="whatsapp-tooltip">Chat with V (Open 24h)</span>
+  </a>
+
+  <!-- Footer -->
+  <footer>
+    <div class="container footer-grid">
+      <div class="footer-info">
+        <a href="index.html" class="logo footer-logo">
+          <svg viewBox="0 0 100 100" class="logo-monogram-svg" xmlns="http://www.w3.org/2000/svg">
+            <circle cx="50" cy="50" r="46" fill="none" stroke="hsl(47, 65%, 53%)" stroke-width="1.5"/>
+            <circle cx="50" cy="50" r="28" fill="#1A0D14"/>
+            <text x="34" y="58" font-family="'Playfair Display', serif" font-weight="700" font-size="28" fill="#F9D9E7">E</text>
+            <text x="49" y="66" font-family="'Playfair Display', serif" font-style="italic" font-weight="500" font-size="26" fill="hsl(47, 65%, 53%)">V</text>
+          </svg>
+          <div class="logo-text">
+            <span class="logo-wordmark">Everything_by_v</span>
+          </div>
+        </a>
+        <p class="footer-desc">Bespoke and ready-to-wear women's dresses designed to embody grace, beauty, and confidence. Order via WhatsApp, customized to fit.</p>
+        <span class="footer-hours-badge">Mon - Fri: 24 Hours Open</span>
+      </div>
+      <div>
+        <h3 class="footer-title">Explore</h3>
+        <ul class="footer-links">
+          <li><a href="index.html" class="footer-link">Home</a></li>
+          <li><a href="shop.html" class="footer-link">Shop Catalog</a></li>
+          <li><a href="about.html" class="footer-link">Our Story</a></li>
+          <li><a href="contact.html" class="footer-link">Contact</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3 class="footer-title">Categories</h3>
+        <ul class="footer-links">
+          <li><a href="shop.html?category=traditional" class="footer-link">Ankara & Traditional</a></li>
+          <li><a href="shop.html?category=evening" class="footer-link">Evening Gowns</a></li>
+          <li><a href="shop.html?category=casual" class="footer-link">Casual Dresses</a></li>
+          <li><a href="shop.html?category=official" class="footer-link">Office Sheaths</a></li>
+          <li><a href="shop.html?category=occasion" class="footer-link">Occasion Wear</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3 class="footer-title">Get in Touch</h3>
+        <ul class="footer-contact-list">
+          <li class="footer-contact-item"><i class="fa-solid fa-location-dot"></i><span>Ruiru, Nairobi, Kenya</span></li>
+          <li class="footer-contact-item"><i class="fa-solid fa-box-open"></i><span>Pickup Point: <a href="https://instagram.com/pickup_mtaani_cs" target="_blank" style="text-decoration:underline;">pickup_mtaani_cs</a></span></li>
+          <li class="footer-contact-item"><i class="fa-brands fa-whatsapp"></i><span><a href="https://wa.me/254794675397" target="_blank">+254 794 675 397</a></span></li>
+          <li class="footer-contact-item"><i class="fa-brands fa-instagram"></i><span><a href="https://instagram.com/everything_by_v" target="_blank">@everything_by_v</a></span></li>
+        </ul>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      <p>&copy; 2026 Everything by V. All rights reserved. Handcrafted in Ruiru, Nairobi.</p>
+      <div class="footer-bottom-links">
+        <a href="contact.html" class="footer-link">Delivery & Terms</a>
+        <a href="https://wa.me/254794675397" class="footer-link">WhatsApp Support</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Lightbox -->
+  <div class="lightbox" id="lightboxModal">
+    <div class="lightbox-content">
+      <div class="lightbox-close" onclick="closeLightbox()">&times;</div>
+      <img class="lightbox-img" id="lightboxImg" src="" alt="">
+      <div class="lightbox-caption" id="lightboxCaption"></div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

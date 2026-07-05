@@ -1,0 +1,363 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact Us | Everything by V | Ruiru, Nairobi</title>
+  
+  <meta name="description" content="Get in touch with Everything by V. WhatsApp +254 794 675 397. Visit us in Ruiru, Nairobi. Collect orders from Pickup Mtaani CS. Open Monday-Friday, 24 Hours.">
+  <meta name="keywords" content="Everything by V contact, WhatsApp order, Ruiru Nairobi boutique, pickup mtaani cs, women dresses contact">
+  <meta name="author" content="Everything by V">
+  
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://everythingbyv.com/contact.html">
+  <meta property="og:title" content="Contact | Everything by V | Ruiru, Nairobi">
+  <meta property="og:description" content="Reach us on WhatsApp +254 794 675 397. Located in Ruiru, Nairobi. Pickup orders from Pickup Mtaani CS. Mon-Fri, 24 Hours.">
+  <meta property="og:image" content="assets/images/hero_dress.png">
+
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><circle cx='50' cy='50' r='46' fill='none' stroke='%23D4AF37' stroke-width='2'/><circle cx='50' cy='50' r='28' fill='%23F9D9E7'/><text x='35' y='58' font-family='serif' font-weight='700' font-size='28' fill='%23E0559E'>E</text><text x='50' y='66' font-family='serif' font-style='italic' font-weight='500' font-size='26' fill='%23D4AF37'>V</text></svg>">
+
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+  <!-- Sticky Header -->
+  <header>
+    <div class="container header-container">
+      <a href="index.html" class="logo">
+        <svg viewBox="0 0 100 100" class="logo-monogram-svg" xmlns="http://www.w3.org/2000/svg">
+          <circle cx="50" cy="50" r="46" fill="none" stroke="hsl(47, 65%, 53%)" stroke-width="1.5" />
+          <g stroke="hsl(47, 65%, 53%)" stroke-width="0.8" opacity="0.4">
+            <line x1="50" y1="4" x2="50" y2="96" />
+            <line x1="4" y1="50" x2="96" y2="50" />
+            <line x1="17.5" y1="17.5" x2="82.5" y2="82.5" />
+            <line x1="17.5" y1="82.5" x2="82.5" y2="17.5" />
+          </g>
+          <circle cx="50" cy="50" r="28" fill="#ffffff" />
+          <text x="34" y="58" font-family="'Playfair Display', serif" font-weight="700" font-size="28" fill="hsl(329, 71%, 61%)">E</text>
+          <text x="49" y="66" font-family="'Playfair Display', serif" font-style="italic" font-weight="500" font-size="26" fill="hsl(47, 65%, 53%)">V</text>
+        </svg>
+        <div class="logo-text">
+          <span class="logo-wordmark">Everything_by_v</span>
+          <span class="logo-tagline">Elegance, Delivered</span>
+        </div>
+      </a>
+      <nav aria-label="Desktop Navigation">
+        <ul class="nav-menu">
+          <li><a href="index.html" class="nav-link">Home</a></li>
+          <li><a href="shop.html" class="nav-link">Shop Catalog</a></li>
+          <li><a href="about.html" class="nav-link">Our Story</a></li>
+          <li><a href="contact.html" class="nav-link active">Contact</a></li>
+        </ul>
+      </nav>
+      <div class="header-actions">
+        <button class="action-btn" id="wishlistBtn" aria-label="View Wishlist">
+          <i class="fa-regular fa-heart" style="font-size: 1.25rem;"></i>
+          <span class="action-badge">0</span>
+        </button>
+        <button class="action-btn menu-toggle" aria-label="Toggle Mobile Menu">
+          <i class="fa-solid fa-bars"></i>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile Navigation Drawer -->
+  <aside class="mobile-drawer" id="mobileDrawer">
+    <div class="drawer-close" aria-label="Close Mobile Menu">&times;</div>
+    <nav aria-label="Mobile Navigation">
+      <ul class="drawer-menu">
+        <li><a href="index.html" class="drawer-link">Home</a></li>
+        <li><a href="shop.html" class="drawer-link">Shop Catalog</a></li>
+        <li><a href="about.html" class="drawer-link">Our Story</a></li>
+        <li><a href="contact.html" class="drawer-link active">Contact</a></li>
+      </ul>
+    </nav>
+    <div class="drawer-footer">
+      <p>📍 Ruiru, Nairobi</p>
+      <p>📞 +254 794 675 397</p>
+      <div class="drawer-socials">
+        <a href="https://instagram.com/everything_by_v" target="_blank" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+        <a href="https://wa.me/254794675397" target="_blank" aria-label="WhatsApp"><i class="fa-brands fa-whatsapp"></i></a>
+      </div>
+    </div>
+  </aside>
+
+  <!-- Wishlist Side Drawer -->
+  <aside class="wishlist-drawer" id="wishlistDrawer">
+    <div class="wishlist-header">
+      <h2 class="wishlist-title">
+        <i class="fa-solid fa-heart" style="color: var(--color-primary);"></i>
+        <span>My Wishlist</span>
+      </h2>
+      <div class="wishlist-close" aria-label="Close Wishlist">&times;</div>
+    </div>
+    <div class="wishlist-items" id="wishlistItems"></div>
+    <div class="wishlist-footer">
+      <div class="wishlist-total">
+        <span>Subtotal:</span>
+        <span class="wishlist-total-price" id="wishlistTotalPrice">KES 0</span>
+      </div>
+      <p style="font-size: 0.75rem; color: var(--color-text-muted); text-align: center;">Ask about size tailoring options and fabric availability.</p>
+      <button class="btn btn-whatsapp" onclick="inquireWishlistWhatsApp()">
+        <i class="fa-brands fa-whatsapp" style="font-size:1.2rem;"></i>
+        <span>Order Wishlist on WhatsApp</span>
+      </button>
+    </div>
+  </aside>
+  <div class="drawer-overlay" id="drawerOverlay"></div>
+
+  <!-- Page Hero Banner -->
+  <section style="background-color: var(--color-white); padding: 60px 0 30px 0;">
+    <div class="container">
+      <div class="section-header" style="margin-bottom: 0;">
+        <span class="section-subtitle">We'd Love to Hear From You</span>
+        <h1 class="section-title" style="font-size: 2.8rem;">Get In Touch</h1>
+        <p class="section-desc">Have questions about a dress, need styling advice, or want to place a custom order? Reach out — we respond fast!</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Sunburst Divider -->
+  <div class="container">
+    <div class="sunburst-divider" style="margin:30px 0 50px;">
+      <div class="sunburst-line"></div>
+      <svg class="sunburst-motif" viewBox="0 0 24 24" fill="currentColor" xmlns="http://www.w3.org/2000/svg">
+        <path d="M12 0c.28 0 .5.22.5.5v3c0 .28-.22.5-.5.5s-.5-.22-.5-.5v-3c0-.28.22-.5.5-.5zm0 20c.28 0 .5.22.5.5v3c0 .28-.22.5-.5.5s-.5-.22-.5-.5v-3c0-.28.22-.5.5-.5zm12-8c0 .28-.22.5-.5.5h-3c-.28 0-.5-.22-.5-.5s.22-.5.5-.5h3c.28 0 .5.22.5.5zM4 12c0 .28-.22.5-.5.5h-3c-.28 0-.5-.22-.5-.5s.22-.5.5-.5h3c.28 0 .5.22.5.5z"/>
+      </svg>
+      <div class="sunburst-line"></div>
+    </div>
+  </div>
+
+  <!-- Contact Content -->
+  <section class="section" style="padding-top: 0;">
+    <div class="container">
+      <div class="contact-grid">
+
+        <!-- Left Column: Contact Details -->
+        <div class="contact-info-panel">
+          <!-- WhatsApp CTA Card -->
+          <div class="contact-item-box" style="background: linear-gradient(135deg, #25D366 0%, #128C7E 100%); color: var(--color-white); border:none;">
+            <div class="contact-item-icon" style="background-color: rgba(255,255,255,0.2); color: var(--color-white);">
+              <i class="fa-brands fa-whatsapp"></i>
+            </div>
+            <div class="contact-item-content">
+              <h3 class="contact-item-title" style="color:#fff;">Chat on WhatsApp</h3>
+              <p class="contact-item-value" style="color: rgba(255,255,255,0.85);">The fastest way to reach us. Tap below to start chatting — we respond within minutes during business hours.</p>
+              <a href="https://wa.me/254794675397?text=Hi%20V!%20🌸%20I%20visited%20your%20website%20and%20would%20like%20to%20chat." target="_blank" class="btn" style="background-color: var(--color-white); color: #128C7E; margin-top: 12px; padding: 10px 20px; font-size:0.85rem;">
+                <i class="fa-brands fa-whatsapp"></i>
+                <span>+254 794 675 397</span>
+              </a>
+            </div>
+          </div>
+
+          <!-- Instagram Card -->
+          <div class="contact-item-box">
+            <div class="contact-item-icon" style="background: linear-gradient(135deg, #f09433 0%, #e6683c 25%, #dc2743 50%, #cc2366 75%, #bc1888 100%); color: var(--color-white);">
+              <i class="fa-brands fa-instagram"></i>
+            </div>
+            <div class="contact-item-content">
+              <h3 class="contact-item-title">Follow on Instagram</h3>
+              <p class="contact-item-value">See latest drops, styling inspiration, and customer features. DMs are open for inquiries too.</p>
+              <a href="https://instagram.com/everything_by_v" target="_blank" style="color:var(--color-primary); font-weight:600; font-size:0.9rem; margin-top:8px; display:inline-block;">@everything_by_v →</a>
+            </div>
+          </div>
+
+          <!-- Business Hours Card -->
+          <div class="contact-item-box">
+            <div class="contact-item-icon">
+              <i class="fa-regular fa-clock"></i>
+            </div>
+            <div class="contact-item-content">
+              <h3 class="contact-item-title">Business Hours</h3>
+              <p class="contact-item-value">
+                <strong>Monday – Friday:</strong> 24 Hours<br>
+                <strong>Saturday – Sunday:</strong> By Appointment
+              </p>
+            </div>
+          </div>
+
+          <!-- Location Card -->
+          <div class="contact-item-box">
+            <div class="contact-item-icon">
+              <i class="fa-solid fa-location-dot"></i>
+            </div>
+            <div class="contact-item-content">
+              <h3 class="contact-item-title">Location</h3>
+              <p class="contact-item-value">
+                Ruiru, Nairobi, Kenya<br>
+                <span style="font-size:0.8rem; color:var(--color-text-muted);">Delivery available across Nairobi, Kiambu County, Thika, and nationwide via courier.</span>
+              </p>
+            </div>
+          </div>
+
+          <!-- Pickup Mtaani CS Card -->
+          <div class="contact-item-box">
+            <div class="contact-item-icon" style="background-color: var(--color-gold-light); color: var(--color-gold-dark);">
+              <i class="fa-solid fa-box-open"></i>
+            </div>
+            <div class="contact-item-content">
+              <h3 class="contact-item-title">Collection Point</h3>
+              <p class="contact-item-value">
+                Orders can be collected from <strong>Pickup Mtaani CS</strong> — our local parcel collection point partner in Ruiru.
+              </p>
+              <div class="pickup-explanation" style="margin-top:10px;">
+                <strong>How it works:</strong> After placing your order on WhatsApp, V will dispatch your package to the Pickup Mtaani CS location. You'll receive a notification when it's ready to collect. It's fast, secure, and convenient!
+                <br><br>
+                <a href="https://instagram.com/pickup_mtaani_cs" target="_blank" style="color:var(--color-gold-dark);">
+                  <i class="fa-brands fa-instagram"></i> @pickup_mtaani_cs on Instagram →
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Right Column: Contact Form + Map -->
+        <div>
+          <!-- Contact Form -->
+          <div class="contact-form-panel" style="margin-bottom: 30px;">
+            <h2 style="font-size: 1.4rem; margin-bottom: 8px; color: var(--color-text);">Send a Quick Message</h2>
+            <p style="font-size: 0.85rem; color: var(--color-text-muted); margin-bottom: 30px;">
+              Fill out the form below and we'll redirect you to WhatsApp to send your message directly. No waiting for email replies!
+            </p>
+            
+            <form id="contactForm">
+              <div class="form-group">
+                <label for="contactName" class="form-label">Your Name</label>
+                <input type="text" id="contactName" class="form-input" placeholder="e.g. Jane Muthoni" required>
+              </div>
+              <div class="form-group">
+                <label for="contactPhone" class="form-label">WhatsApp Number (Optional)</label>
+                <input type="tel" id="contactPhone" class="form-input" placeholder="e.g. 0712 345 678">
+              </div>
+              <div class="form-group">
+                <label for="contactMessage" class="form-label">Your Message</label>
+                <textarea id="contactMessage" class="form-input" placeholder="Hi V, I'm interested in a custom Ankara dress for my wedding..." required></textarea>
+              </div>
+              <button type="submit" class="btn btn-primary" style="width: 100%;">
+                <i class="fa-brands fa-whatsapp" style="font-size:1.2rem;"></i>
+                <span>Send via WhatsApp</span>
+              </button>
+            </form>
+          </div>
+
+          <!-- Leaflet Map Section -->
+          <div>
+            <h2 style="font-size: 1.2rem; margin-bottom: 15px; color: var(--color-text);">
+              <i class="fa-solid fa-map-location-dot" style="color:var(--color-primary); margin-right:8px;"></i>
+              Find Us in Ruiru
+            </h2>
+            <div class="map-container" id="leafletMap">
+              <!-- Interactive Leaflet map loads here via script.js -->
+              <div style="display:flex; align-items:center; justify-content:center; height:100%; color:var(--color-text-muted); flex-direction:column; gap:10px;">
+                <i class="fa-solid fa-spinner fa-spin" style="font-size:1.5rem; color:var(--color-primary);"></i>
+                <span style="font-size:0.85rem;">Loading map...</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Future Enhancements Section (subtle callout) -->
+  <section class="section section-bg-white" style="padding: 50px 0;">
+    <div class="container" style="text-align:center; max-width:700px;">
+      <h2 style="font-size: 1.4rem; margin-bottom: 10px; color: var(--color-text);">Coming Soon</h2>
+      <p style="color:var(--color-text-muted); font-size:0.9rem; margin-bottom: 25px;">
+        We're working on exciting new features to serve you better. Stay tuned!
+      </p>
+      <div style="display: flex; gap: 15px; flex-wrap: wrap; justify-content: center;">
+        <span style="background-color:var(--color-bg); padding:8px 18px; border-radius:50px; font-size:0.8rem; font-weight:600; color:var(--color-primary); border: 1px solid rgba(224,85,158,0.15);">
+          <i class="fa-solid fa-mobile-screen-button"></i> M-Pesa Checkout
+        </span>
+        <span style="background-color:var(--color-bg); padding:8px 18px; border-radius:50px; font-size:0.8rem; font-weight:600; color:var(--color-primary); border: 1px solid rgba(224,85,158,0.15);">
+          <i class="fa-solid fa-ruler"></i> Size Guide
+        </span>
+        <span style="background-color:var(--color-bg); padding:8px 18px; border-radius:50px; font-size:0.8rem; font-weight:600; color:var(--color-primary); border: 1px solid rgba(224,85,158,0.15);">
+          <i class="fa-solid fa-star-half-stroke"></i> Customer Reviews
+        </span>
+        <span style="background-color:var(--color-bg); padding:8px 18px; border-radius:50px; font-size:0.8rem; font-weight:600; color:var(--color-primary); border: 1px solid rgba(224,85,158,0.15);">
+          <i class="fa-solid fa-gauge-high"></i> Owner Dashboard
+        </span>
+      </div>
+    </div>
+  </section>
+
+  <!-- Floating WhatsApp -->
+  <a href="https://wa.me/254794675397?text=Hi%20V!%20🌸%20I%20visited%20your%20website%20and%20would%20love%20to%20know%20more%20about%20your%20dress%20catalog." target="_blank" class="whatsapp-float" aria-label="Chat on WhatsApp">
+    <i class="fa-brands fa-whatsapp" style="font-size: 2rem;"></i>
+    <div class="whatsapp-float-pulse"></div>
+    <span class="whatsapp-tooltip">Chat with V (Open 24h)</span>
+  </a>
+
+  <!-- Footer -->
+  <footer>
+    <div class="container footer-grid">
+      <div class="footer-info">
+        <a href="index.html" class="logo footer-logo">
+          <svg viewBox="0 0 100 100" class="logo-monogram-svg" xmlns="http://www.w3.org/2000/svg">
+            <circle cx="50" cy="50" r="46" fill="none" stroke="hsl(47, 65%, 53%)" stroke-width="1.5"/>
+            <circle cx="50" cy="50" r="28" fill="#1A0D14"/>
+            <text x="34" y="58" font-family="'Playfair Display', serif" font-weight="700" font-size="28" fill="#F9D9E7">E</text>
+            <text x="49" y="66" font-family="'Playfair Display', serif" font-style="italic" font-weight="500" font-size="26" fill="hsl(47, 65%, 53%)">V</text>
+          </svg>
+          <div class="logo-text">
+            <span class="logo-wordmark">Everything_by_v</span>
+          </div>
+        </a>
+        <p class="footer-desc">Bespoke and ready-to-wear women's dresses designed to embody grace, beauty, and confidence. Order via WhatsApp, customized to fit.</p>
+        <span class="footer-hours-badge">Mon - Fri: 24 Hours Open</span>
+      </div>
+      <div>
+        <h3 class="footer-title">Explore</h3>
+        <ul class="footer-links">
+          <li><a href="index.html" class="footer-link">Home</a></li>
+          <li><a href="shop.html" class="footer-link">Shop Catalog</a></li>
+          <li><a href="about.html" class="footer-link">Our Story</a></li>
+          <li><a href="contact.html" class="footer-link">Contact</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3 class="footer-title">Categories</h3>
+        <ul class="footer-links">
+          <li><a href="shop.html?category=traditional" class="footer-link">Ankara & Traditional</a></li>
+          <li><a href="shop.html?category=evening" class="footer-link">Evening Gowns</a></li>
+          <li><a href="shop.html?category=casual" class="footer-link">Casual Dresses</a></li>
+          <li><a href="shop.html?category=official" class="footer-link">Office Sheaths</a></li>
+          <li><a href="shop.html?category=occasion" class="footer-link">Occasion Wear</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3 class="footer-title">Get in Touch</h3>
+        <ul class="footer-contact-list">
+          <li class="footer-contact-item"><i class="fa-solid fa-location-dot"></i><span>Ruiru, Nairobi, Kenya</span></li>
+          <li class="footer-contact-item"><i class="fa-solid fa-box-open"></i><span>Pickup Point: <a href="https://instagram.com/pickup_mtaani_cs" target="_blank" style="text-decoration:underline;">pickup_mtaani_cs</a></span></li>
+          <li class="footer-contact-item"><i class="fa-brands fa-whatsapp"></i><span><a href="https://wa.me/254794675397" target="_blank">+254 794 675 397</a></span></li>
+          <li class="footer-contact-item"><i class="fa-brands fa-instagram"></i><span><a href="https://instagram.com/everything_by_v" target="_blank">@everything_by_v</a></span></li>
+        </ul>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      <p>&copy; 2026 Everything by V. All rights reserved. Handcrafted in Ruiru, Nairobi.</p>
+      <div class="footer-bottom-links">
+        <a href="contact.html" class="footer-link">Delivery & Terms</a>
+        <a href="https://wa.me/254794675397" class="footer-link">WhatsApp Support</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Lightbox -->
+  <div class="lightbox" id="lightboxModal">
+    <div class="lightbox-content">
+      <div class="lightbox-close" onclick="closeLightbox()">&times;</div>
+      <img class="lightbox-img" id="lightboxImg" src="" alt="">
+      <div class="lightbox-caption" id="lightboxCaption"></div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

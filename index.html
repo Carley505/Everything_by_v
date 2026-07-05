@@ -1,0 +1,512 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Everything by V | Modern & Elegant Women's Dresses | Ruiru, Nairobi</title>
+  
+  <!-- SEO Meta Tags -->
+  <meta name="description" content="Shop elegant, made-to-order and in-stock casual, official, evening, traditional/Ankara, and occasion wear dresses by Everything by V. Located in Ruiru, Nairobi. Quick WhatsApp ordering!">
+  <meta name="keywords" content="Everything by V, women dresses Nairobi, Ankara dresses, evening gowns, official wear, casual dresses, Ruiru fashion, pickup mtaani cs">
+  <meta name="author" content="Everything by V">
+  
+  <!-- Open Graph / Facebook -->
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://everythingbyv.com/">
+  <meta property="og:title" content="Everything by V | Elegance, Delivered">
+  <meta property="og:description" content="Stunning custom-made and ready-to-wear women's dresses. Order directly on WhatsApp and collect via Pickup Mtaani CS in Ruiru, Nairobi.">
+  <meta property="og:image" content="assets/images/hero_dress.png">
+
+  <!-- Twitter -->
+  <meta property="twitter:card" content="summary_large_image">
+  <meta property="twitter:title" content="Everything by V | Elegance, Delivered">
+  <meta property="twitter:description" content="Stunning custom-made and ready-to-wear women's dresses. Order directly on WhatsApp and collect via Pickup Mtaani CS in Ruiru, Nairobi.">
+  <meta property="twitter:image" content="assets/images/hero_dress.png">
+
+  <!-- Favicon (derived from EV monogram design) -->
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><circle cx='50' cy='50' r='46' fill='none' stroke='%23D4AF37' stroke-width='2'/><circle cx='50' cy='50' r='28' fill='%23F9D9E7'/><text x='35' y='58' font-family='serif' font-weight='700' font-size='28' fill='%23E0559E'>E</text><text x='50' y='66' font-family='serif' font-style='italic' font-weight='500' font-size='26' fill='%23D4AF37'>V</text></svg>">
+
+  <!-- Stylesheets -->
+  <link rel="stylesheet" href="style.css">
+  
+  <!-- FontAwesome Icons (for UI icons) -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+  <!-- Sticky Header -->
+  <header>
+    <div class="container header-container">
+      <!-- Logo Monogram + Wordmark -->
+      <a href="index.html" class="logo" id="headerLogo">
+        <!-- SVG Monogram -->
+        <svg viewBox="0 0 100 100" class="logo-monogram-svg" xmlns="http://www.w3.org/2000/svg">
+          <circle cx="50" cy="50" r="46" fill="none" stroke="hsl(47, 65%, 53%)" stroke-width="1.5" />
+          <g stroke="hsl(47, 65%, 53%)" stroke-width="0.8" opacity="0.4">
+            <line x1="50" y1="4" x2="50" y2="96" />
+            <line x1="4" y1="50" x2="96" y2="50" />
+            <line x1="17.5" y1="17.5" x2="82.5" y2="82.5" />
+            <line x1="17.5" y1="82.5" x2="82.5" y2="17.5" />
+          </g>
+          <circle cx="50" cy="50" r="28" fill="#ffffff" />
+          <text x="34" y="58" font-family="'Playfair Display', serif" font-weight="700" font-size="28" fill="hsl(329, 71%, 61%)">E</text>
+          <text x="49" y="66" font-family="'Playfair Display', serif" font-style="italic" font-weight="500" font-size="26" fill="hsl(47, 65%, 53%)">V</text>
+        </svg>
+        <div class="logo-text">
+          <span class="logo-wordmark">Everything_by_v</span>
+          <span class="logo-tagline">Elegance, Delivered</span>
+        </div>
+      </a>
+
+      <!-- Desktop Nav -->
+      <nav aria-label="Desktop Navigation">
+        <ul class="nav-menu">
+          <li><a href="index.html" class="nav-link active">Home</a></li>
+          <li><a href="shop.html" class="nav-link">Shop Catalog</a></li>
+          <li><a href="about.html" class="nav-link">Our Story</a></li>
+          <li><a href="contact.html" class="nav-link">Contact</a></li>
+        </ul>
+      </nav>
+
+      <!-- Actions (Wishlist & Mobile Burger) -->
+      <div class="header-actions">
+        <button class="action-btn" id="wishlistBtn" aria-label="View Wishlist">
+          <i class="fa-regular fa-heart" style="font-size: 1.25rem;"></i>
+          <span class="action-badge">0</span>
+        </button>
+        
+        <button class="action-btn menu-toggle" aria-label="Toggle Mobile Menu">
+          <i class="fa-solid fa-bars"></i>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile Navigation Drawer -->
+  <aside class="mobile-drawer" id="mobileDrawer">
+    <div class="drawer-close" aria-label="Close Mobile Menu">&times;</div>
+    <nav aria-label="Mobile Navigation">
+      <ul class="drawer-menu">
+        <li><a href="index.html" class="drawer-link active">Home</a></li>
+        <li><a href="shop.html" class="drawer-link">Shop Catalog</a></li>
+        <li><a href="about.html" class="drawer-link">Our Story</a></li>
+        <li><a href="contact.html" class="drawer-link">Contact</a></li>
+      </ul>
+    </nav>
+    <div class="drawer-footer">
+      <p>📍 Ruiru, Nairobi</p>
+      <p>📞 +254 794 675 397</p>
+      <div class="drawer-socials">
+        <a href="https://instagram.com/everything_by_v" target="_blank" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+        <a href="https://wa.me/254794675397" target="_blank" aria-label="WhatsApp"><i class="fa-brands fa-whatsapp"></i></a>
+      </div>
+    </div>
+  </aside>
+
+  <!-- Wishlist Side Drawer -->
+  <aside class="wishlist-drawer" id="wishlistDrawer">
+    <div class="wishlist-header">
+      <h2 class="wishlist-title">
+        <i class="fa-solid fa-heart" style="color: var(--color-primary);"></i>
+        <span>My Wishlist</span>
+      </h2>
+      <div class="wishlist-close" aria-label="Close Wishlist">&times;</div>
+    </div>
+    
+    <div class="wishlist-items" id="wishlistItems">
+      <!-- Items will load here dynamically -->
+    </div>
+    
+    <div class="wishlist-footer">
+      <div class="wishlist-total">
+        <span>Subtotal:</span>
+        <span class="wishlist-total-price" id="wishlistTotalPrice">KES 0</span>
+      </div>
+      <p style="font-size: 0.75rem; color: var(--color-text-muted); text-align: center;">
+        Ask about size tailoring options and fabric availability.
+      </p>
+      <button class="btn btn-whatsapp" onclick="inquireWishlistWhatsApp()">
+        <i class="fa-brands fa-whatsapp" style="font-size:1.2rem;"></i>
+        <span>Order Wishlist on WhatsApp</span>
+      </button>
+    </div>
+  </aside>
+
+  <!-- Backdrop overlay for Drawers -->
+  <div class="drawer-overlay" id="drawerOverlay"></div>
+
+  <!-- Hero Section -->
+  <section class="hero" id="homeHero">
+    <div class="container hero-grid">
+      <div class="hero-content">
+        <span class="hero-subtitle">New Collection</span>
+        <h1 class="hero-title">Timeless Grace, <br><span>Tailored For You.</span></h1>
+        <p class="hero-desc">Explore beautiful women's dresses designed to bring elegance into your everyday life. From vibrant Ankara prints to sophisticated evening gowns, customized to fit your unique silhouette.</p>
+        <div class="btn-group">
+          <a href="shop.html" class="btn btn-primary">
+            <span>Shop The Catalog</span>
+            <i class="fa-solid fa-arrow-right"></i>
+          </a>
+          <a href="https://wa.me/254794675397?text=Hi%20V!%20🌸%20I%20visited%20your%20website%20and%20would%20love%20to%20inquire%20about%20your%20latest%20designs." target="_blank" class="btn btn-secondary">
+            <i class="fa-brands fa-whatsapp" style="color:#25D366; font-size:1.15rem;"></i>
+            <span>Chat With Us</span>
+          </a>
+        </div>
+      </div>
+
+      <div class="hero-image-wrapper">
+        <div class="hero-image-frame">
+          <img src="assets/images/hero_dress.png" alt="Everything by V elegant occasion dress display">
+        </div>
+        <div class="hero-image-badge">
+          <span class="hero-image-badge-title">Handcrafted in</span>
+          <span class="hero-image-badge-desc">Ruiru, Nairobi</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Decorative sunburst divider -->
+  <div class="container">
+    <div class="sunburst-divider">
+      <div class="sunburst-line"></div>
+      <svg class="sunburst-motif" viewBox="0 0 24 24" fill="currentColor" xmlns="http://www.w3.org/2000/svg">
+        <path d="M12 0c.28 0 .5.22.5.5v3c0 .28-.22.5-.5.5s-.5-.22-.5-.5v-3c0-.28.22-.5.5-.5zm0 20c.28 0 .5.22.5.5v3c0 .28-.22.5-.5.5s-.5-.22-.5-.5v-3c0-.28.22-.5.5-.5zm12-8c0 .28-.22.5-.5.5h-3c-.28 0-.5-.22-.5-.5s.22-.5.5-.5h3c.28 0 .5.22.5.5zM4 12c0 .28-.22.5-.5.5h-3c-.28 0-.5-.22-.5-.5s.22-.5.5-.5h3c.28 0 .5.22.5.5zm14.48-6.48c.2-.2.5-.2.7 0l2.12 2.12c.2.2.2.5 0 .7s-.5.2-.7 0l-2.12-2.12c-.2-.2-.2-.5 0-.7zm-12.72 12.72c.2-.2.5-.2.7 0l2.12 2.12c.2.2.2.5 0 .7s-.5.2-.7 0l-2.12-2.12c-.2-.2-.2-.5 0-.7zm12.72 0c-.2-.2-.2-.5 0-.7l2.12-2.12c.2-.2.5-.2.7 0s.2.5 0 .7l-2.12 2.12c-.2.2-.5.2-.7 0zm-12.72-12.72c-.2-.2-.2-.5 0-.7l2.12-2.12c.2-.2.5-.2.7 0s.2.5 0 .7l-2.12 2.12c-.2.2-.5.2-.7 0z"/>
+      </svg>
+      <div class="sunburst-line"></div>
+    </div>
+  </div>
+
+  <!-- Why Shop With Us Section -->
+  <section class="section section-bg-white" id="whyShop">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-subtitle">Our Promise</span>
+        <h2 class="section-title">Why Shop With Everything by V?</h2>
+        <p class="section-desc">We combine premium materials, artisan tailoring, and personalized service to design dresses you will love to wear.</p>
+      </div>
+
+      <div class="features-grid">
+        <!-- Feature 1 -->
+        <div class="feature-card">
+          <div class="feature-icon-wrapper">
+            <i class="fa-solid fa-gem"></i>
+          </div>
+          <h3 class="feature-title">Quality Fabrics</h3>
+          <p class="feature-desc">We select high-grade African cotton wax prints, soft crepe, breathable chiffon, and premium satin that feel amazing and last.</p>
+        </div>
+        <!-- Feature 2 -->
+        <div class="feature-card">
+          <div class="feature-icon-wrapper">
+            <i class="fa-solid fa-scissors"></i>
+          </div>
+          <h3 class="feature-title">Made-to-Order</h3>
+          <p class="feature-desc">Get the perfect fit. Send us your measurements via WhatsApp, and we will tailor the dress specifically to your curves.</p>
+        </div>
+        <!-- Feature 3 -->
+        <div class="feature-card">
+          <div class="feature-icon-wrapper">
+            <i class="fa-solid fa-truck-fast"></i>
+          </div>
+          <h3 class="feature-title">Quick Delivery</h3>
+          <p class="feature-desc">Fast nationwide shipping across Kenya. Collect convenient and affordable parcels directly from Pickup Mtaani CS in Ruiru.</p>
+        </div>
+        <!-- Feature 4 -->
+        <div class="feature-card">
+          <div class="feature-icon-wrapper">
+            <i class="fa-solid fa-comments"></i>
+          </div>
+          <h3 class="feature-title">Approachable Care</h3>
+          <p class="feature-desc">No complicated checkouts. Chat directly with the designer, review fabric swatches, and customize styles directly on WhatsApp.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Categories Grid Preview -->
+  <section class="section" id="categoriesGrid">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-subtitle">Browse Styles</span>
+        <h2 class="section-title">Shop by Category</h2>
+        <p class="section-desc">Discover the perfect look for any environment. Tap to view filtered catalog lists.</p>
+      </div>
+
+      <div class="category-grid">
+        <!-- Category 1 -->
+        <div class="category-card" data-category="traditional">
+          <img class="category-img" src="assets/images/traditional_dress.png" alt="Ankara traditional styles" loading="lazy">
+          <div class="category-overlay">
+            <h3 class="category-name">Ankara / Traditional</h3>
+            <span class="category-link-text">Explore Ankara <i class="fa-solid fa-arrow-right"></i></span>
+          </div>
+        </div>
+        <!-- Category 2 -->
+        <div class="category-card" data-category="evening">
+          <img class="category-img" src="assets/images/evening_dress.png" alt="Elegant evening gowns" loading="lazy">
+          <div class="category-overlay">
+            <h3 class="category-name">Evening / Dinner</h3>
+            <span class="category-link-text">Explore Gowns <i class="fa-solid fa-arrow-right"></i></span>
+          </div>
+        </div>
+        <!-- Category 3 -->
+        <div class="category-card" data-category="casual">
+          <img class="category-img" src="assets/images/casual_dress.png" alt="Casual chic day dresses" loading="lazy">
+          <div class="category-overlay">
+            <h3 class="category-name">Casual Wear</h3>
+            <span class="category-link-text">Explore Casual <i class="fa-solid fa-arrow-right"></i></span>
+          </div>
+        </div>
+        <!-- Category 4 -->
+        <div class="category-card" data-category="official">
+          <img class="category-img" src="assets/images/official_dress.png" alt="Polished office sheath dresses" loading="lazy">
+          <div class="category-overlay">
+            <h3 class="category-name">Official / Office</h3>
+            <span class="category-link-text">Explore Workwear <i class="fa-solid fa-arrow-right"></i></span>
+          </div>
+        </div>
+        <!-- Category 5 -->
+        <div class="category-card" data-category="occasion">
+          <img class="category-img" src="assets/images/occasion_dress.png" alt="Special occasion wedding guest dresses" loading="lazy">
+          <div class="category-overlay">
+            <h3 class="category-name">Occasion Wear</h3>
+            <span class="category-link-text">Explore Special <i class="fa-solid fa-arrow-right"></i></span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Featured / New Arrivals Section -->
+  <section class="section section-bg-white" id="newArrivals">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-subtitle">Hot Styles</span>
+        <h2 class="section-title">New Arrivals</h2>
+        <p class="section-desc">Our latest designs, handcrafted and tailored for elegance. Tap heart icons to wishlist, or order via WhatsApp.</p>
+      </div>
+
+      <!-- Rendered dynamically from script.js -->
+      <div class="products-grid" id="featuredProductsGrid">
+        <!-- Loader Placeholder -->
+        <div style="grid-column: 1/-1; text-align: center; padding: 40px; color: var(--color-text-muted);">
+          <i class="fa-solid fa-spinner fa-spin" style="font-size:2rem; color:var(--color-primary);"></i>
+          <p style="margin-top:10px;">Loading beautiful dresses...</p>
+        </div>
+      </div>
+
+      <div style="text-align: center; margin-top: 50px;">
+        <a href="shop.html" class="btn btn-primary">
+          <span>View All Dresses</span>
+          <i class="fa-solid fa-bag-shopping"></i>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Customer Testimonials Section -->
+  <section class="section" id="testimonials">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-subtitle">Love Letters</span>
+        <h2 class="section-title">What Our V-Queens Say</h2>
+        <p class="section-desc">Real stories from customers who experienced our custom tailoring and personal service.</p>
+      </div>
+
+      <div class="testimonials-grid">
+        <!-- Testimonial 1 -->
+        <div class="testimonial-card">
+          <p class="testimonial-text">"I ordered the Dahlia Ankara Dress for my graduation, and I received so many compliments! The fitting was perfect since V customized it to my measurements. Pickup Mtaani CS delivery in Ruiru was extremely fast!"</p>
+          <div class="testimonial-author">
+            <div class="testimonial-avatar-placeholder">PN</div>
+            <div class="testimonial-author-info">
+              <span class="testimonial-author-name">Phyllis N.</span>
+              <span class="testimonial-author-role">Ruiru Customer</span>
+              <div class="testimonial-stars">
+                <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+              </div>
+            </div>
+          </div>
+        </div>
+        <!-- Testimonial 2 -->
+        <div class="testimonial-card">
+          <p class="testimonial-text">"Everything by V has become my go-to boutique. The fabrics are beautiful and high-quality, and the prices are very affordable compared to retail malls. Plus, V is incredibly sweet and responsive on WhatsApp!"</p>
+          <div class="testimonial-author">
+            <div class="testimonial-avatar-placeholder">MW</div>
+            <div class="testimonial-author-info">
+              <span class="testimonial-author-name">Mary W.</span>
+              <span class="testimonial-author-role">Nairobi CBD Customer</span>
+              <div class="testimonial-stars">
+                <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+              </div>
+            </div>
+          </div>
+        </div>
+        <!-- Testimonial 3 -->
+        <div class="testimonial-card">
+          <p class="testimonial-text">"The Gabriella Sheath dress fits like a glove and is perfect for my office meetings. I love that V offers made-to-order options so we don't have to worry about standard fitting issues. Highly recommended boutique!"</p>
+          <div class="testimonial-author">
+            <div class="testimonial-avatar-placeholder">AM</div>
+            <div class="testimonial-author-info">
+              <span class="testimonial-author-name">Angela M.</span>
+              <span class="testimonial-author-role">Thika Customer</span>
+              <div class="testimonial-stars">
+                <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Broadcast Signup Banner -->
+  <section class="container" style="margin-bottom: 80px;">
+    <div class="broadcast-banner">
+      <div class="broadcast-content">
+        <h2 class="broadcast-title">Join our VIP WhatsApp List</h2>
+        <p class="broadcast-desc">Get first access to new collections, exclusive fabric arrivals, and special promotions. We only send 1-2 curated updates a month.</p>
+      </div>
+      <form class="broadcast-form" id="broadcastForm">
+        <input type="tel" class="broadcast-input" placeholder="Enter WhatsApp Number (e.g. 0712345678)" required>
+        <button type="submit" class="btn btn-primary" style="padding:14px 24px;">Subscribe</button>
+      </form>
+    </div>
+  </section>
+
+  <!-- Instagram Strip Gallery -->
+  <section class="section section-bg-white" style="padding-bottom: 0;">
+    <div class="container">
+      <div class="section-header" style="margin-bottom:30px;">
+        <span class="section-subtitle">Follow Our Journey</span>
+        <h2 class="section-title">As Seen On Instagram</h2>
+        <p class="section-desc">See how our pieces are styled by real women. Mention <a href="https://instagram.com/everything_by_v" target="_blank" style="color:var(--color-primary); font-weight:600;">@everything_by_v</a> in your photos!</p>
+      </div>
+    </div>
+    
+    <div class="instagram-strip">
+      <div class="instagram-item">
+        <img class="instagram-img" src="assets/images/casual_dress.png" alt="Styled casual dress on Instagram" loading="lazy">
+        <div class="instagram-hover"><i class="fa-brands fa-instagram"></i></div>
+      </div>
+      <div class="instagram-item">
+        <img class="instagram-img" src="assets/images/evening_dress.png" alt="Styled evening gown on Instagram" loading="lazy">
+        <div class="instagram-hover"><i class="fa-brands fa-instagram"></i></div>
+      </div>
+      <div class="instagram-item">
+        <img class="instagram-img" src="assets/images/traditional_dress.png" alt="Styled traditional Ankara dress on Instagram" loading="lazy">
+        <div class="instagram-hover"><i class="fa-brands fa-instagram"></i></div>
+      </div>
+      <div class="instagram-item">
+        <img class="instagram-img" src="assets/images/official_dress.png" alt="Styled official dress on Instagram" loading="lazy">
+        <div class="instagram-hover"><i class="fa-brands fa-instagram"></i></div>
+      </div>
+      <div class="instagram-item">
+        <img class="instagram-img" src="assets/images/occasion_dress.png" alt="Styled occasion wear dress on Instagram" loading="lazy">
+        <div class="instagram-hover"><i class="fa-brands fa-instagram"></i></div>
+      </div>
+      <div class="instagram-item">
+        <img class="instagram-img" src="assets/images/hero_dress.png" alt="Styled occasion dress on Instagram" loading="lazy">
+        <div class="instagram-hover"><i class="fa-brands fa-instagram"></i></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Sticky/Floating WhatsApp Button -->
+  <a href="https://wa.me/254794675397?text=Hi%20V!%20🌸%20I%20visited%20your%20website%20and%20would%20love%20to%20know%20more%20about%20your%20dress%20catalog." target="_blank" class="whatsapp-float" aria-label="Chat on WhatsApp">
+    <i class="fa-brands fa-whatsapp" style="font-size: 2rem;"></i>
+    <div class="whatsapp-float-pulse"></div>
+    <span class="whatsapp-tooltip">Chat with V (Open 24h)</span>
+  </a>
+
+  <!-- Footer -->
+  <footer>
+    <div class="container footer-grid">
+      <!-- Info Column -->
+      <div class="footer-info">
+        <a href="index.html" class="logo footer-logo">
+          <!-- Monogram Logo SVG -->
+          <svg viewBox="0 0 100 100" class="logo-monogram-svg" xmlns="http://www.w3.org/2000/svg">
+            <circle cx="50" cy="50" r="46" fill="none" stroke="hsl(47, 65%, 53%)" stroke-width="1.5"/>
+            <circle cx="50" cy="50" r="28" fill="#1A0D14"/>
+            <text x="34" y="58" font-family="'Playfair Display', serif" font-weight="700" font-size="28" fill="#F9D9E7">E</text>
+            <text x="49" y="66" font-family="'Playfair Display', serif" font-style="italic" font-weight="500" font-size="26" fill="hsl(47, 65%, 53%)">V</text>
+          </svg>
+          <div class="logo-text">
+            <span class="logo-wordmark">Everything_by_v</span>
+          </div>
+        </a>
+        <p class="footer-desc">Bespoke and ready-to-wear women's dresses designed to embody grace, beauty, and confidence. Order via WhatsApp, customized to fit.</p>
+        <span class="footer-hours-badge">Mon - Fri: 24 Hours Open</span>
+      </div>
+
+      <!-- Quick Links -->
+      <div>
+        <h3 class="footer-title">Explore</h3>
+        <ul class="footer-links">
+          <li><a href="index.html" class="footer-link">Home</a></li>
+          <li><a href="shop.html" class="footer-link">Shop Catalog</a></li>
+          <li><a href="about.html" class="footer-link">Our Story</a></li>
+          <li><a href="contact.html" class="footer-link">Contact & Location</a></li>
+        </ul>
+      </div>
+
+      <!-- Categories -->
+      <div>
+        <h3 class="footer-title">Categories</h3>
+        <ul class="footer-links">
+          <li><a href="shop.html?category=traditional" class="footer-link">Ankara & Traditional</a></li>
+          <li><a href="shop.html?category=evening" class="footer-link">Evening Gowns</a></li>
+          <li><a href="shop.html?category=casual" class="footer-link">Casual Dresses</a></li>
+          <li><a href="shop.html?category=official" class="footer-link">Office Sheaths</a></li>
+          <li><a href="shop.html?category=occasion" class="footer-link">Occasion Wear</a></li>
+        </ul>
+      </div>
+
+      <!-- Contact Info -->
+      <div>
+        <h3 class="footer-title">Get in Touch</h3>
+        <ul class="footer-contact-list">
+          <li class="footer-contact-item">
+            <i class="fa-solid fa-location-dot"></i>
+            <span>Ruiru, Nairobi, Kenya</span>
+          </li>
+          <li class="footer-contact-item">
+            <i class="fa-solid fa-box-open"></i>
+            <span>Pickup Point: <a href="https://instagram.com/pickup_mtaani_cs" target="_blank" style="text-decoration:underline;">pickup_mtaani_cs</a></span>
+          </li>
+          <li class="footer-contact-item">
+            <i class="fa-brands fa-whatsapp"></i>
+            <span><a href="https://wa.me/254794675397" target="_blank">+254 794 675 397</a></span>
+          </li>
+          <li class="footer-contact-item">
+            <i class="fa-brands fa-instagram"></i>
+            <span><a href="https://instagram.com/everything_by_v" target="_blank">@everything_by_v</a></span>
+          </li>
+        </ul>
+      </div>
+    </div>
+
+    <!-- Bottom Copyright Area -->
+    <div class="container footer-bottom">
+      <p>&copy; 2026 Everything by V. All rights reserved. Handcrafted in Ruiru, Nairobi.</p>
+      <div class="footer-bottom-links">
+        <a href="contact.html" class="footer-link">Delivery & Terms</a>
+        <a href="https://wa.me/254794675397" class="footer-link">WhatsApp Support</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Lightbox Modal (For Image Zoom) -->
+  <div class="lightbox" id="lightboxModal">
+    <div class="lightbox-content">
+      <div class="lightbox-close" onclick="closeLightbox()">&times;</div>
+      <img class="lightbox-img" id="lightboxImg" src="" alt="">
+      <div class="lightbox-caption" id="lightboxCaption"></div>
+    </div>
+  </div>
+
+  <!-- JavaScript -->
+  <script src="script.js"></script>
+</body>
+</html>

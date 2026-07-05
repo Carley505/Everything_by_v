@@ -1,0 +1,130 @@
+[
+  {
+    "id": "dahlia-ankara-dress",
+    "name": "Dahlia Ankara Dress",
+    "price": 3500,
+    "category": "traditional",
+    "image": "assets/images/traditional_dress.png",
+    "gallery": [
+      "assets/images/traditional_dress.png"
+    ],
+    "description": "A vibrant, modern Ankara-inspired wrap dress with sweeping flared sleeves and a flattering self-tie waist. Designed to celebrate heritage with contemporary style.",
+    "sizes": ["S", "M", "L", "XL", "XXL"],
+    "colors": ["Pink & Gold Motif"],
+    "availability": "Made to Order",
+    "fabric": "100% Premium African Wax Cotton",
+    "care": "Hand wash cold with like colors, iron on reverse."
+  },
+  {
+    "id": "sienna-floral-wrap",
+    "name": "Sienna Floral Wrap",
+    "price": 2800,
+    "category": "casual",
+    "image": "assets/images/casual_dress.png",
+    "gallery": [
+      "assets/images/casual_dress.png"
+    ],
+    "description": "An airy, lightweight floral wrap dress perfect for Sunday brunches, casual dates, or relaxing afternoons. Features delicate ruffle details and a deep V-neckline.",
+    "sizes": ["XS", "S", "M", "L"],
+    "colors": ["Blush Pink", "Sage Green"],
+    "availability": "In Stock",
+    "fabric": "Breathable Chiffon with soft inner lining",
+    "care": "Machine wash delicate, hang dry."
+  },
+  {
+    "id": "gabriella-pleated-sheath",
+    "name": "Gabriella Pleated Sheath",
+    "price": 3200,
+    "category": "official",
+    "image": "assets/images/official_dress.png",
+    "gallery": [
+      "assets/images/official_dress.png"
+    ],
+    "description": "Elevate your workwear wardrobe with this elegant knee-length sheath dress. Features structured shoulders, subtle front pleats, and a matching fabric belt for a defined silhouette.",
+    "sizes": ["S", "M", "L", "XL"],
+    "colors": ["Rose Plum", "Deep Charcoal"],
+    "availability": "In Stock",
+    "fabric": "Premium Stretch Crepe",
+    "care": "Dry clean recommended or gentle hand wash."
+  },
+  {
+    "id": "aurelia-satin-slip",
+    "name": "Aurelia Satin Slip",
+    "price": 4500,
+    "category": "evening",
+    "image": "assets/images/evening_dress.png",
+    "gallery": [
+      "assets/images/evening_dress.png"
+    ],
+    "description": "A stunning floor-length cowl-neck evening gown in luxurious heavy-weight satin. Features a daring high thigh slit and adjustable cross-back spaghetti straps.",
+    "sizes": ["S", "M", "L"],
+    "colors": ["Rose-Magenta", "Golden Champagne"],
+    "availability": "Made to Order",
+    "fabric": "Luxury Liquid Satin",
+    "care": "Dry clean only."
+  },
+  {
+    "id": "clara-lace-occasion",
+    "name": "Clara Lace Occasion Dress",
+    "price": 4900,
+    "category": "occasion",
+    "image": "assets/images/occasion_dress.png",
+    "gallery": [
+      "assets/images/occasion_dress.png"
+    ],
+    "description": "A breathtaking lace occasion dress designed for weddings, galas, and special milestones. Features intricate gold embroidery over a soft blush tulle overlay.",
+    "sizes": ["S", "M", "L", "XL"],
+    "colors": ["Blush & Gold"],
+    "availability": "Made to Order",
+    "fabric": "Premium Lace and Soft Tulle",
+    "care": "Hand wash cold, lay flat to dry."
+  },
+  {
+    "id": "zahara-ankara-shift",
+    "name": "Zahara Ankara Shift",
+    "price": 3000,
+    "category": "traditional",
+    "image": "assets/images/traditional_dress.png",
+    "gallery": [
+      "assets/images/traditional_dress.png"
+    ],
+    "description": "A modern everyday shift dress featuring eye-catching Ankara border prints. Effortless style combined with premium comfort. Includes functional side pockets.",
+    "sizes": ["S", "M", "L", "XL", "XXL", "3XL"],
+    "colors": ["Pink & Gold Geometric"],
+    "availability": "In Stock",
+    "fabric": "100% Cotton Wax Print",
+    "care": "Dry clean or cold hand wash."
+  },
+  {
+    "id": "vesper-velvet-midi",
+    "name": "Vesper Velvet Midi",
+    "price": 4200,
+    "category": "evening",
+    "image": "assets/images/evening_dress.png",
+    "gallery": [
+      "assets/images/evening_dress.png"
+    ],
+    "description": "A plush, form-fitting stretch velvet midi dress with an off-the-shoulder sweetheart neckline. Perfect for cold evenings and dinner dates.",
+    "sizes": ["S", "M", "L", "XL"],
+    "colors": ["Midnight Plum", "Crimson Magenta"],
+    "availability": "In Stock",
+    "fabric": "Royal Stretch Velvet",
+    "care": "Hand wash warm, do not iron directly (steam only)."
+  },
+  {
+    "id": "seraphina-sunburst-maxi",
+    "name": "Seraphina Sunburst Maxi",
+    "price": 5200,
+    "category": "occasion",
+    "image": "assets/images/hero_dress.png",
+    "gallery": [
+      "assets/images/hero_dress.png"
+    ],
+    "description": "The ultimate showstopper maxi dress. Featuring a sunburst pleated bodice and a tiered flowing skirt that moves beautifully with every step.",
+    "sizes": ["S", "M", "L", "XL"],
+    "colors": ["Magenta Pink", "Gold Accented"],
+    "availability": "Made to Order",
+    "fabric": "Premium Pleated Georgette",
+    "care": "Hand wash cold, hang dry."
+  }
+]
