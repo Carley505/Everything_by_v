@@ -67,7 +67,11 @@ button, input, select, textarea {
   color: inherit;
   background: none;
   border: none;
-  outline: none;
+}
+
+button:focus-visible, input:focus-visible, select:focus-visible, textarea:focus-visible {
+  outline: 2px solid var(--color-primary);
+  outline-offset: 2px;
 }
 
 img {
@@ -271,7 +275,7 @@ header.scrolled .header-container {
   top: 0;
   right: -300px;
   width: 280px;
-  height: 100vh;
+  height: 100dvh;
   background-color: var(--color-white);
   z-index: 1000;
   padding: 30px;
@@ -279,11 +283,13 @@ header.scrolled .header-container {
   display: flex;
   flex-direction: column;
   gap: 40px;
-  transition: right 0.4s cubic-bezier(0.25, 0.8, 0.25, 1);
+  visibility: hidden;
+  transition: right 0.4s cubic-bezier(0.25, 0.8, 0.25, 1), visibility 0.4s cubic-bezier(0.25, 0.8, 0.25, 1);
 }
 
 .mobile-drawer.open {
   right: 0;
+  visibility: visible;
 }
 
 .drawer-close {
@@ -349,8 +355,8 @@ header.scrolled .header-container {
   position: fixed;
   top: 0;
   left: 0;
-  width: 100vw;
-  height: 100vh;
+  width: 100%;
+  height: 100%;
   background-color: rgba(0,0,0,0.4);
   backdrop-filter: blur(4px);
   z-index: 999;
@@ -598,7 +604,7 @@ header.scrolled .header-container {
 
 .features-grid {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 250px), 1fr));
   gap: 30px;
 }
 
@@ -727,7 +733,7 @@ header.scrolled .header-container {
 /* Product Card Component */
 .products-grid {
   display: grid;
-  grid-template-columns: repeat(auto-fill, minmax(270px, 1fr));
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 270px), 1fr));
   gap: 30px;
 }
 
@@ -950,7 +956,7 @@ header.scrolled .header-container {
 /* Testimonials Section */
 .testimonials-grid {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 300px), 1fr));
   gap: 30px;
 }
 
@@ -1842,8 +1848,8 @@ textarea.form-input {
   position: fixed;
   top: 0;
   left: 0;
-  width: 100vw;
-  height: 100vh;
+  width: 100%;
+  height: 100%;
   background-color: rgba(42, 26, 34, 0.95);
   backdrop-filter: blur(8px);
   z-index: 1100;
@@ -1935,7 +1941,7 @@ textarea.form-input {
   top: 0;
   right: -450px;
   width: 420px;
-  height: 100vh;
+  height: 100dvh;
   background-color: var(--color-white);
   z-index: 1010;
   padding: 30px;
@@ -1943,11 +1949,13 @@ textarea.form-input {
   display: flex;
   flex-direction: column;
   gap: 25px;
-  transition: right 0.4s cubic-bezier(0.25, 0.8, 0.25, 1);
+  visibility: hidden;
+  transition: right 0.4s cubic-bezier(0.25, 0.8, 0.25, 1), visibility 0.4s cubic-bezier(0.25, 0.8, 0.25, 1);
 }
 
 .wishlist-drawer.open {
   right: 0;
+  visibility: visible;
 }
 
 .wishlist-header {
@@ -2096,6 +2104,11 @@ textarea.form-input {
 @keyframes rotateClockwise {
   from { transform: rotate(0deg); }
   to { transform: rotate(360deg); }
+}
+
+@keyframes fadeOut {
+  from { opacity: 1; }
+  to { opacity: 0; }
 }
 
 /* Broadcast Banner Signup */
@@ -2252,21 +2265,22 @@ textarea.form-input {
   }
   
   .filter-sidebar {
-    display: none;
+    display: block;
+    visibility: hidden;
     position: fixed;
     top: 0;
     left: -300px;
     width: 280px;
-    height: 100vh;
+    height: 100dvh;
     z-index: 1005;
     border-radius: 0;
     box-shadow: 5px 0 25px rgba(0,0,0,0.15);
     overflow-y: auto;
-    transition: left 0.4s ease;
+    transition: left 0.4s ease, visibility 0.4s ease;
   }
   
   .filter-sidebar.open {
-    display: block;
+    visibility: visible;
     left: 0;
   }
   
@@ -2303,6 +2317,15 @@ textarea.form-input {
     grid-template-columns: 1fr;
     padding: 30px;
     gap: 25px;
+  }
+  
+  .broadcast-form {
+    flex-direction: column;
+    width: 100%;
+  }
+  
+  .broadcast-input {
+    width: 100%;
   }
   
   .wishlist-drawer {

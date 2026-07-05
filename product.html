@@ -70,7 +70,7 @@
 
   <!-- Mobile Navigation Drawer -->
   <aside class="mobile-drawer" id="mobileDrawer">
-    <div class="drawer-close" aria-label="Close Mobile Menu">&times;</div>
+    <button class="drawer-close" aria-label="Close Mobile Menu">&times;</button>
     <nav aria-label="Mobile Navigation">
       <ul class="drawer-menu">
         <li><a href="index.html" class="drawer-link">Home</a></li>
@@ -83,8 +83,8 @@
       <p>📍 Ruiru, Nairobi</p>
       <p>📞 +254 794 675 397</p>
       <div class="drawer-socials">
-        <a href="https://instagram.com/everything_by_v" target="_blank" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
-        <a href="https://wa.me/254794675397" target="_blank" aria-label="WhatsApp"><i class="fa-brands fa-whatsapp"></i></a>
+        <a href="https://instagram.com/everything_by_v" target="_blank" rel="noopener noreferrer" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+        <a href="https://wa.me/254794675397" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp"><i class="fa-brands fa-whatsapp"></i></a>
       </div>
     </div>
   </aside>
@@ -96,7 +96,7 @@
         <i class="fa-solid fa-heart" style="color: var(--color-primary);"></i>
         <span>My Wishlist</span>
       </h2>
-      <div class="wishlist-close" aria-label="Close Wishlist">&times;</div>
+      <button class="wishlist-close" aria-label="Close Wishlist">&times;</button>
     </div>
     <div class="wishlist-items" id="wishlistItems">
       <!-- Loaded dynamically -->
@@ -134,7 +134,7 @@
       <!-- Left Column: Image Gallery -->
       <section class="product-gallery-wrapper" aria-label="Product Gallery">
         <div class="product-gallery-main" id="pdGalleryMain">
-          <img id="pdMainImage" src="assets/images/hero_dress.png" alt="Loading dress image">
+          <img id="pdMainImage" src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1 1'%3E%3Crect width='100%25' height='100%25' fill='%23F9D9E7'/%3E%3C/svg%3E" alt="Loading dress image">
           <div style="position:absolute; bottom:15px; right:15px; background:rgba(0,0,0,0.5); color:#fff; width:36px; height:36px; border-radius:50%; display:flex; align-items:center; justify-content:center;">
             <i class="fa-solid fa-magnifying-glass-plus" style="font-size:0.95rem;"></i>
           </div>
@@ -287,15 +287,15 @@
           </li>
           <li class="footer-contact-item">
             <i class="fa-solid fa-box-open"></i>
-            <span>Pickup Point: <a href="https://instagram.com/pickup_mtaani_cs" target="_blank" style="text-decoration:underline;">pickup_mtaani_cs</a></span>
+            <span>Pickup Point: <a href="https://instagram.com/pickup_mtaani_cs" target="_blank" rel="noopener noreferrer" style="text-decoration:underline;">pickup_mtaani_cs</a></span>
           </li>
           <li class="footer-contact-item">
             <i class="fa-brands fa-whatsapp"></i>
-            <span><a href="https://wa.me/254794675397" target="_blank">+254 794 675 397</a></span>
+            <span><a href="https://wa.me/254794675397" target="_blank" rel="noopener noreferrer">+254 794 675 397</a></span>
           </li>
           <li class="footer-contact-item">
             <i class="fa-brands fa-instagram"></i>
-            <span><a href="https://instagram.com/everything_by_v" target="_blank">@everything_by_v</a></span>
+            <span><a href="https://instagram.com/everything_by_v" target="_blank" rel="noopener noreferrer">@everything_by_v</a></span>
           </li>
         </ul>
       </div>
@@ -305,7 +305,7 @@
       <p>&copy; 2026 Everything by V. All rights reserved. Handcrafted in Ruiru, Nairobi.</p>
       <div class="footer-bottom-links">
         <a href="contact.html" class="footer-link">Delivery & Terms</a>
-        <a href="https://wa.me/254794675397" class="footer-link">WhatsApp Support</a>
+        <a href="https://wa.me/254794675397" target="_blank" rel="noopener noreferrer" class="footer-link">WhatsApp Support</a>
       </div>
     </div>
   </footer>
@@ -313,7 +313,7 @@
   <!-- Lightbox Modal -->
   <div class="lightbox" id="lightboxModal">
     <div class="lightbox-content">
-      <div class="lightbox-close" onclick="closeLightbox()">&times;</div>
+      <button class="lightbox-close" onclick="closeLightbox()">&times;</button>
       <img class="lightbox-img" id="lightboxImg" src="" alt="">
       <div class="lightbox-caption" id="lightboxCaption"></div>
     </div>

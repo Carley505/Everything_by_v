@@ -20,18 +20,22 @@ document.addEventListener('DOMContentLoaded', () => {
   const isContact = pagePath.includes('contact.html');
   const isAbout = pagePath.includes('about.html');
 
-  // Load product data
-  if (isHome || isShop || isProduct) {
-    fetchProducts().then(data => {
-      allProducts = data;
-      if (isHome) initHomePage();
-      if (isShop) initShopPage();
-      if (isProduct) initProductDetailPage();
-    }).catch(err => {
-      console.error("Error loading products:", err);
-      showToast("Could not load products. Please check connection.");
-    });
-  }
+  // Load product data globally for all pages to support the wishlist drawer items
+  fetchProducts().then(data => {
+    allProducts = data;
+    if (isHome) initHomePage();
+    if (isShop) initShopPage();
+    if (isProduct) initProductDetailPage();
+    
+    // Force render wishlist items once data is loaded (this enables it on About/Contact too)
+    renderWishlistItems();
+  }).catch(err => {
+    console.error("Error loading products:", err);
+    showToast("Could not load products. Please check connection.");
+    if (isHome) renderFetchError('featuredProductsGrid');
+    if (isShop) renderFetchError('shopProductsGrid');
+    if (isProduct) renderProductFetchError();
+  });
 
   if (isContact) {
     initContactPage();
@@ -100,23 +104,62 @@ function initGlobalUI() {
     });
   }
 
-  // Contact Form Submission (Mocked)
+  // Contact Form Submission (WhatsApp Redirect)
   const contactForm = document.getElementById('contactForm');
   if (contactForm) {
     contactForm.addEventListener('submit', (e) => {
       e.preventDefault();
       const name = document.getElementById('contactName').value.trim();
+      const phoneEl = document.getElementById('contactPhone');
+      const phone = phoneEl ? phoneEl.value.trim() : '';
       const message = document.getElementById('contactMessage').value.trim();
       if (name && message) {
         showToast(`Thank you, ${name}! Redirecting you to WhatsApp...`);
         setTimeout(() => {
-          const encodedText = encodeURIComponent(`Hi V, my name is ${name}. I visited your website and wanted to say: ${message}`);
+          let msg = `Hi V, my name is ${name}.`;
+          if (phone) msg += ` (Phone: ${phone})`;
+          msg += ` I visited your website and wanted to say: ${message}`;
+          const encodedText = encodeURIComponent(msg);
           window.open(`https://wa.me/${whatsappNumber}?text=${encodedText}`, '_blank');
         }, 1500);
         contactForm.reset();
       }
     });
   }
+
+  // Handle Escape key to close drawers & lightbox
+  window.addEventListener('keydown', (e) => {
+    if (e.key === 'Escape') {
+      const mobileDrawer = document.getElementById('mobileDrawer');
+      const wishlistDrawer = document.getElementById('wishlistDrawer');
+      const filterSidebar = document.getElementById('filterSidebar');
+      const lightboxModal = document.getElementById('lightboxModal');
+      const drawerOverlay = document.getElementById('drawerOverlay');
+
+      let closedAny = false;
+
+      if (mobileDrawer && mobileDrawer.classList.contains('open')) {
+        mobileDrawer.classList.remove('open');
+        closedAny = true;
+      }
+      if (wishlistDrawer && wishlistDrawer.classList.contains('open')) {
+        wishlistDrawer.classList.remove('open');
+        closedAny = true;
+      }
+      if (filterSidebar && filterSidebar.classList.contains('open')) {
+        filterSidebar.classList.remove('open');
+        closedAny = true;
+      }
+      if (lightboxModal && lightboxModal.style.display === 'flex') {
+        closeLightbox();
+        closedAny = true;
+      }
+
+      if (closedAny && drawerOverlay) {
+        drawerOverlay.style.display = 'none';
+      }
+    }
+  });
 }
 
 // Fetch products from JSON
@@ -229,12 +272,12 @@ function renderWishlistItems() {
         <a href="shop.html" class="btn btn-primary btn-sm" style="font-size:0.85rem; padding:10px 20px;">Browse Catalog</a>
       </div>
     `;
-    totalPriceEl.textContent = "KES 0";
-    wishlistFooter.style.display = 'none';
+    if (totalPriceEl) totalPriceEl.textContent = "KES 0";
+    if (wishlistFooter) wishlistFooter.style.display = 'none';
     return;
   }
 
-  wishlistFooter.style.display = 'flex';
+  if (wishlistFooter) wishlistFooter.style.display = 'flex';
   itemsContainer.innerHTML = '';
   
   let total = 0;
@@ -246,14 +289,19 @@ function renderWishlistItems() {
     
     total += product.price;
     
+    // Safely escape product names and parameters to prevent XSS
+    const escapedId = escapeHtml(product.id);
+    const escapedName = escapeHtml(product.name);
+    const escapedImage = escapeHtml(product.image);
+    
     const itemHtml = `
-      <div class="wishlist-item" data-id="${product.id}">
-        <img src="${product.image}" alt="${product.name}" class="wishlist-item-img">
+      <div class="wishlist-item" data-id="${escapedId}">
+        <img src="${escapedImage}" alt="${escapedName}" class="wishlist-item-img">
         <div class="wishlist-item-details">
-          <a href="product.html?id=${product.id}" class="wishlist-item-name">${product.name}</a>
+          <a href="product.html?id=${escapedId}" class="wishlist-item-name">${escapedName}</a>
           <span class="wishlist-item-price">KES ${product.price.toLocaleString()}</span>
         </div>
-        <button class="wishlist-item-remove" onclick="toggleWishlist('${product.id}')" title="Remove Item">
+        <button class="wishlist-item-remove" onclick="toggleWishlist('${escapedId}')" title="Remove Item">
           <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
             <line x1="18" y1="6" x2="6" y2="18"></line>
             <line x1="6" y1="6" x2="18" y2="18"></line>
@@ -264,7 +312,7 @@ function renderWishlistItems() {
     itemsContainer.insertAdjacentHTML('beforeend', itemHtml);
   });
   
-  totalPriceEl.textContent = `KES ${total.toLocaleString()}`;
+  if (totalPriceEl) totalPriceEl.textContent = `KES ${total.toLocaleString()}`;
 }
 
 // Inquire details about wishlist via WhatsApp
@@ -428,8 +476,12 @@ function filterAndRenderProducts() {
   } else if (currentFilters.sortBy === 'price-desc') {
     filtered.sort((a, b) => b.price - a.price);
   } else if (currentFilters.sortBy === 'newest') {
-    // Treat larger indices as newer in mock
-    filtered.reverse();
+    // Stable sort: sort by descending index in allProducts
+    filtered.sort((a, b) => {
+      const indexA = allProducts.findIndex(p => p.id === a.id);
+      const indexB = allProducts.findIndex(p => p.id === b.id);
+      return indexB - indexA;
+    });
   }
 
   // Render Grid
@@ -525,7 +577,7 @@ function initProductDetailPage() {
 
   const product = allProducts.find(p => p.id === productId);
   if (!product) {
-    window.location.href = 'shop.html';
+    renderProductNotFoundError();
     return;
   }
 
@@ -780,15 +832,20 @@ function showToast(message) {
 
   const toast = document.createElement('div');
   toast.className = 'toast';
-  toast.innerHTML = `
-    <span>${message}</span>
-    <span class="toast-close">&times;</span>
-  `;
-
+  
+  // Safe XSS-free DOM assignment
+  const contentSpan = document.createElement('span');
+  contentSpan.textContent = message;
+  const closeSpan = document.createElement('span');
+  closeSpan.className = 'toast-close';
+  closeSpan.innerHTML = '&times;'; // safe static glyph
+  
+  toast.appendChild(contentSpan);
+  toast.appendChild(closeSpan);
   container.appendChild(toast);
 
   // Bind close button
-  toast.querySelector('.toast-close').addEventListener('click', () => {
+  closeSpan.addEventListener('click', () => {
     toast.style.animation = 'fadeOut 0.3s forwards';
     setTimeout(() => toast.remove(), 300);
   });
@@ -800,4 +857,100 @@ function showToast(message) {
       if (toast.parentElement) toast.remove();
     }, 300);
   }, 3500);
+}
+
+/* Helper: Escape HTML strings to prevent XSS injection */
+function escapeHtml(str) {
+  if (typeof str !== 'string') return str;
+  return str.replace(/&/g, "&amp;")
+            .replace(/</g, "&lt;")
+            .replace(/>/g, "&gt;")
+            .replace(/"/g, "&quot;")
+            .replace(/'/g, "&#039;");
+}
+
+/* Fallback: Render error message in a products grid on fetch failure */
+function renderFetchError(gridId) {
+  const grid = document.getElementById(gridId);
+  if (!grid) return;
+  grid.innerHTML = `
+    <div style="grid-column: 1/-1; text-align: center; padding: 40px 20px; color: var(--color-text-muted);">
+      <i class="fa-solid fa-triangle-exclamation" style="font-size:2rem; color:var(--color-gold); margin-bottom:10px;"></i>
+      <p style="font-weight:600; color:var(--color-text); margin-bottom:5px;">Unable to load products</p>
+      <p style="font-size:0.9rem; margin-bottom:15px;">Please check your internet connection and try again.</p>
+      <button class="btn btn-secondary btn-sm" onclick="retryFetch()" style="padding: 8px 16px; font-size: 0.85rem; border-radius:50px;">
+        <i class="fa-solid fa-rotate-right"></i> Retry Loading
+      </button>
+    </div>
+  `;
+}
+
+/* Fallback: Render product details page error state when product id is invalid */
+function renderProductNotFoundError() {
+  const main = document.querySelector('main');
+  if (!main) return;
+  main.innerHTML = `
+    <div style="text-align: center; padding: 80px 20px; color: var(--color-text-muted); max-width: 600px; margin: 0 auto;">
+      <i class="fa-solid fa-face-frown" style="font-size:3.5rem; color:var(--color-primary-light); margin-bottom:20px;"></i>
+      <h1 style="font-size:2rem; color:var(--color-text); margin-bottom:10px; font-family:var(--font-heading); font-style:italic;">Dress Not Found</h1>
+      <p style="margin-bottom:25px;">The dress you are looking for might have been sold out, removed, or the link is invalid. Explore our catalog to find more beautiful designs!</p>
+      <a href="shop.html" class="btn btn-primary">
+        <i class="fa-solid fa-bag-shopping"></i>
+        <span>Explore Catalog</span>
+      </a>
+    </div>
+  `;
+}
+
+/* Fallback: Render product details page load failure error state */
+function renderProductFetchError() {
+  const main = document.querySelector('main');
+  if (!main) return;
+  main.innerHTML = `
+    <div style="text-align: center; padding: 80px 20px; color: var(--color-text-muted); max-width: 600px; margin: 0 auto;">
+      <i class="fa-solid fa-triangle-exclamation" style="font-size:3.5rem; color:var(--color-gold); margin-bottom:20px;"></i>
+      <h1 style="font-size:2rem; color:var(--color-text); margin-bottom:10px; font-family:var(--font-heading); font-style:italic;">Unable to Load Details</h1>
+      <p style="margin-bottom:25px;">We couldn't connect to our product catalog. Please check your internet connection and try again.</p>
+      <button class="btn btn-primary" onclick="retryFetch()">
+        <i class="fa-solid fa-rotate-right"></i>
+        <span>Retry Loading</span>
+      </button>
+    </div>
+  `;
+}
+
+/* Retry logic: Re-fetches the database and re-runs page initialization logic */
+function retryFetch() {
+  const pagePath = window.location.pathname;
+  const isHome = pagePath.endsWith('index.html') || pagePath === '/' || pagePath.endsWith('/');
+  const isShop = pagePath.includes('shop.html');
+  const isProduct = pagePath.includes('product.html');
+  
+  // Show spinner again on whichever grid is present
+  const grids = ['featuredProductsGrid', 'shopProductsGrid'];
+  grids.forEach(id => {
+    const grid = document.getElementById(id);
+    if (grid) {
+      grid.innerHTML = `
+        <div style="grid-column: 1/-1; text-align: center; padding: 40px; color: var(--color-text-muted);">
+          <i class="fa-solid fa-spinner fa-spin" style="font-size:2rem; color:var(--color-primary);"></i>
+          <p style="margin-top:10px;">Loading beautiful dresses...</p>
+        </div>
+      `;
+    }
+  });
+
+  fetchProducts().then(data => {
+    allProducts = data;
+    if (isHome) initHomePage();
+    if (isShop) initShopPage();
+    if (isProduct) initProductDetailPage();
+    renderWishlistItems();
+  }).catch(err => {
+    console.error("Error retrying products load:", err);
+    showToast("Could not load products. Please check connection.");
+    if (isHome) renderFetchError('featuredProductsGrid');
+    if (isShop) renderFetchError('shopProductsGrid');
+    if (isProduct) renderProductFetchError();
+  });
 }

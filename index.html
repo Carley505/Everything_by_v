@@ -84,7 +84,7 @@
 
   <!-- Mobile Navigation Drawer -->
   <aside class="mobile-drawer" id="mobileDrawer">
-    <div class="drawer-close" aria-label="Close Mobile Menu">&times;</div>
+    <button class="drawer-close" aria-label="Close Mobile Menu">&times;</button>
     <nav aria-label="Mobile Navigation">
       <ul class="drawer-menu">
         <li><a href="index.html" class="drawer-link active">Home</a></li>
@@ -97,8 +97,8 @@
       <p>📍 Ruiru, Nairobi</p>
       <p>📞 +254 794 675 397</p>
       <div class="drawer-socials">
-        <a href="https://instagram.com/everything_by_v" target="_blank" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
-        <a href="https://wa.me/254794675397" target="_blank" aria-label="WhatsApp"><i class="fa-brands fa-whatsapp"></i></a>
+        <a href="https://instagram.com/everything_by_v" target="_blank" rel="noopener noreferrer" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+        <a href="https://wa.me/254794675397" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp"><i class="fa-brands fa-whatsapp"></i></a>
       </div>
     </div>
   </aside>
@@ -110,7 +110,7 @@
         <i class="fa-solid fa-heart" style="color: var(--color-primary);"></i>
         <span>My Wishlist</span>
       </h2>
-      <div class="wishlist-close" aria-label="Close Wishlist">&times;</div>
+      <button class="wishlist-close" aria-label="Close Wishlist">&times;</button>
     </div>
     
     <div class="wishlist-items" id="wishlistItems">
@@ -147,7 +147,7 @@
             <span>Shop The Catalog</span>
             <i class="fa-solid fa-arrow-right"></i>
           </a>
-          <a href="https://wa.me/254794675397?text=Hi%20V!%20🌸%20I%20visited%20your%20website%20and%20would%20love%20to%20inquire%20about%20your%20latest%20designs." target="_blank" class="btn btn-secondary">
+          <a href="https://wa.me/254794675397?text=Hi%20V!%20🌸%20I%20visited%20your%20website%20and%20would%20love%20to%20inquire%20about%20your%20latest%20designs." target="_blank" rel="noopener noreferrer" class="btn btn-secondary">
             <i class="fa-brands fa-whatsapp" style="color:#25D366; font-size:1.15rem;"></i>
             <span>Chat With Us</span>
           </a>
@@ -368,7 +368,7 @@
         <p class="broadcast-desc">Get first access to new collections, exclusive fabric arrivals, and special promotions. We only send 1-2 curated updates a month.</p>
       </div>
       <form class="broadcast-form" id="broadcastForm">
-        <input type="tel" class="broadcast-input" placeholder="Enter WhatsApp Number (e.g. 0712345678)" required>
+        <input type="tel" class="broadcast-input" placeholder="Enter WhatsApp Number (e.g. 0712345678)" aria-label="WhatsApp Number" required>
         <button type="submit" class="btn btn-primary" style="padding:14px 24px;">Subscribe</button>
       </form>
     </div>
@@ -492,7 +492,7 @@
       <p>&copy; 2026 Everything by V. All rights reserved. Handcrafted in Ruiru, Nairobi.</p>
       <div class="footer-bottom-links">
         <a href="contact.html" class="footer-link">Delivery & Terms</a>
-        <a href="https://wa.me/254794675397" class="footer-link">WhatsApp Support</a>
+        <a href="https://wa.me/254794675397" target="_blank" rel="noopener noreferrer" class="footer-link">WhatsApp Support</a>
       </div>
     </div>
   </footer>
@@ -500,7 +500,7 @@
   <!-- Lightbox Modal (For Image Zoom) -->
   <div class="lightbox" id="lightboxModal">
     <div class="lightbox-content">
-      <div class="lightbox-close" onclick="closeLightbox()">&times;</div>
+      <button class="lightbox-close" onclick="closeLightbox()">&times;</button>
       <img class="lightbox-img" id="lightboxImg" src="" alt="">
       <div class="lightbox-caption" id="lightboxCaption"></div>
     </div>

@@ -65,7 +65,7 @@
 
   <!-- Mobile Navigation Drawer -->
   <aside class="mobile-drawer" id="mobileDrawer">
-    <div class="drawer-close" aria-label="Close Mobile Menu">&times;</div>
+    <button class="drawer-close" aria-label="Close Mobile Menu">&times;</button>
     <nav aria-label="Mobile Navigation">
       <ul class="drawer-menu">
         <li><a href="index.html" class="drawer-link">Home</a></li>
@@ -78,8 +78,8 @@
       <p>📍 Ruiru, Nairobi</p>
       <p>📞 +254 794 675 397</p>
       <div class="drawer-socials">
-        <a href="https://instagram.com/everything_by_v" target="_blank" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
-        <a href="https://wa.me/254794675397" target="_blank" aria-label="WhatsApp"><i class="fa-brands fa-whatsapp"></i></a>
+        <a href="https://instagram.com/everything_by_v" target="_blank" rel="noopener noreferrer" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+        <a href="https://wa.me/254794675397" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp"><i class="fa-brands fa-whatsapp"></i></a>
       </div>
     </div>
   </aside>
@@ -91,7 +91,7 @@
         <i class="fa-solid fa-heart" style="color: var(--color-primary);"></i>
         <span>My Wishlist</span>
       </h2>
-      <div class="wishlist-close" aria-label="Close Wishlist">&times;</div>
+      <button class="wishlist-close" aria-label="Close Wishlist">&times;</button>
     </div>
     <div class="wishlist-items" id="wishlistItems"></div>
     <div class="wishlist-footer">
@@ -145,7 +145,7 @@
             <div class="contact-item-content">
               <h3 class="contact-item-title" style="color:#fff;">Chat on WhatsApp</h3>
               <p class="contact-item-value" style="color: rgba(255,255,255,0.85);">The fastest way to reach us. Tap below to start chatting — we respond within minutes during business hours.</p>
-              <a href="https://wa.me/254794675397?text=Hi%20V!%20🌸%20I%20visited%20your%20website%20and%20would%20like%20to%20chat." target="_blank" class="btn" style="background-color: var(--color-white); color: #128C7E; margin-top: 12px; padding: 10px 20px; font-size:0.85rem;">
+              <a href="https://wa.me/254794675397?text=Hi%20V!%20🌸%20I%20visited%20your%20website%20and%20would%20like%20to%20chat." target="_blank" rel="noopener noreferrer" class="btn" style="background-color: var(--color-white); color: #128C7E; margin-top: 12px; padding: 10px 20px; font-size:0.85rem;">
                 <i class="fa-brands fa-whatsapp"></i>
                 <span>+254 794 675 397</span>
               </a>
@@ -160,7 +160,7 @@
             <div class="contact-item-content">
               <h3 class="contact-item-title">Follow on Instagram</h3>
               <p class="contact-item-value">See latest drops, styling inspiration, and customer features. DMs are open for inquiries too.</p>
-              <a href="https://instagram.com/everything_by_v" target="_blank" style="color:var(--color-primary); font-weight:600; font-size:0.9rem; margin-top:8px; display:inline-block;">@everything_by_v →</a>
+              <a href="https://instagram.com/everything_by_v" target="_blank" rel="noopener noreferrer" style="color:var(--color-primary); font-weight:600; font-size:0.9rem; margin-top:8px; display:inline-block;">@everything_by_v →</a>
             </div>
           </div>
 
@@ -205,7 +205,7 @@
               <div class="pickup-explanation" style="margin-top:10px;">
                 <strong>How it works:</strong> After placing your order on WhatsApp, V will dispatch your package to the Pickup Mtaani CS location. You'll receive a notification when it's ready to collect. It's fast, secure, and convenient!
                 <br><br>
-                <a href="https://instagram.com/pickup_mtaani_cs" target="_blank" style="color:var(--color-gold-dark);">
+                <a href="https://instagram.com/pickup_mtaani_cs" target="_blank" rel="noopener noreferrer" style="color:var(--color-gold-dark);">
                   <i class="fa-brands fa-instagram"></i> @pickup_mtaani_cs on Instagram →
                 </a>
               </div>
@@ -248,7 +248,7 @@
               <i class="fa-solid fa-map-location-dot" style="color:var(--color-primary); margin-right:8px;"></i>
               Find Us in Ruiru
             </h2>
-            <div class="map-container" id="leafletMap">
+            <div class="map-container" id="leafletMap" role="application" aria-label="Interactive map centered on Ruiru, Nairobi showing our pickup location">
               <!-- Interactive Leaflet map loads here via script.js -->
               <div style="display:flex; align-items:center; justify-content:center; height:100%; color:var(--color-text-muted); flex-direction:column; gap:10px;">
                 <i class="fa-solid fa-spinner fa-spin" style="font-size:1.5rem; color:var(--color-primary);"></i>
@@ -287,7 +287,7 @@
   </section>
 
   <!-- Floating WhatsApp -->
-  <a href="https://wa.me/254794675397?text=Hi%20V!%20🌸%20I%20visited%20your%20website%20and%20would%20love%20to%20know%20more%20about%20your%20dress%20catalog." target="_blank" class="whatsapp-float" aria-label="Chat on WhatsApp">
+  <a href="https://wa.me/254794675397?text=Hi%20V!%20🌸%20I%20visited%20your%20website%20and%20would%20love%20to%20know%20more%20about%20your%20dress%20catalog." target="_blank" rel="noopener noreferrer" class="whatsapp-float" aria-label="Chat on WhatsApp">
     <i class="fa-brands fa-whatsapp" style="font-size: 2rem;"></i>
     <div class="whatsapp-float-pulse"></div>
     <span class="whatsapp-tooltip">Chat with V (Open 24h)</span>
@@ -334,9 +334,9 @@
         <h3 class="footer-title">Get in Touch</h3>
         <ul class="footer-contact-list">
           <li class="footer-contact-item"><i class="fa-solid fa-location-dot"></i><span>Ruiru, Nairobi, Kenya</span></li>
-          <li class="footer-contact-item"><i class="fa-solid fa-box-open"></i><span>Pickup Point: <a href="https://instagram.com/pickup_mtaani_cs" target="_blank" style="text-decoration:underline;">pickup_mtaani_cs</a></span></li>
-          <li class="footer-contact-item"><i class="fa-brands fa-whatsapp"></i><span><a href="https://wa.me/254794675397" target="_blank">+254 794 675 397</a></span></li>
-          <li class="footer-contact-item"><i class="fa-brands fa-instagram"></i><span><a href="https://instagram.com/everything_by_v" target="_blank">@everything_by_v</a></span></li>
+          <li class="footer-contact-item"><i class="fa-solid fa-box-open"></i><span>Pickup Point: <a href="https://instagram.com/pickup_mtaani_cs" target="_blank" rel="noopener noreferrer" style="text-decoration:underline;">pickup_mtaani_cs</a></span></li>
+          <li class="footer-contact-item"><i class="fa-brands fa-whatsapp"></i><span><a href="https://wa.me/254794675397" target="_blank" rel="noopener noreferrer">+254 794 675 397</a></span></li>
+          <li class="footer-contact-item"><i class="fa-brands fa-instagram"></i><span><a href="https://instagram.com/everything_by_v" target="_blank" rel="noopener noreferrer">@everything_by_v</a></span></li>
         </ul>
       </div>
     </div>
@@ -344,7 +344,7 @@
       <p>&copy; 2026 Everything by V. All rights reserved. Handcrafted in Ruiru, Nairobi.</p>
       <div class="footer-bottom-links">
         <a href="contact.html" class="footer-link">Delivery & Terms</a>
-        <a href="https://wa.me/254794675397" class="footer-link">WhatsApp Support</a>
+        <a href="https://wa.me/254794675397" target="_blank" rel="noopener noreferrer" class="footer-link">WhatsApp Support</a>
       </div>
     </div>
   </footer>
@@ -352,7 +352,7 @@
   <!-- Lightbox -->
   <div class="lightbox" id="lightboxModal">
     <div class="lightbox-content">
-      <div class="lightbox-close" onclick="closeLightbox()">&times;</div>
+      <button class="lightbox-close" onclick="closeLightbox()">&times;</button>
       <img class="lightbox-img" id="lightboxImg" src="" alt="">
       <div class="lightbox-caption" id="lightboxCaption"></div>
     </div>
