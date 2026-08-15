@@ -4,9 +4,9 @@
     "name": "Dahlia Ankara Dress",
     "price": 3500,
     "category": "traditional",
-    "image": "assets/images/traditional_dress.png",
+    "image": "assets/images/traditional_dress.jpg",
     "gallery": [
-      "assets/images/traditional_dress.png"
+      "assets/images/traditional_dress.jpg"
     ],
     "description": "A vibrant, modern Ankara-inspired wrap dress with sweeping flared sleeves and a flattering self-tie waist. Designed to celebrate heritage with contemporary style.",
     "sizes": ["S", "M", "L", "XL", "XXL"],
@@ -20,9 +20,9 @@
     "name": "Sienna Floral Wrap",
     "price": 2800,
     "category": "casual",
-    "image": "assets/images/casual_dress.png",
+    "image": "assets/images/casual_dress.jpg",
     "gallery": [
-      "assets/images/casual_dress.png"
+      "assets/images/casual_dress.jpg"
     ],
     "description": "An airy, lightweight floral wrap dress perfect for Sunday brunches, casual dates, or relaxing afternoons. Features delicate ruffle details and a deep V-neckline.",
     "sizes": ["XS", "S", "M", "L"],
@@ -36,9 +36,9 @@
     "name": "Gabriella Pleated Sheath",
     "price": 3200,
     "category": "official",
-    "image": "assets/images/official_dress.png",
+    "image": "assets/images/official_dress.jpg",
     "gallery": [
-      "assets/images/official_dress.png"
+      "assets/images/official_dress.jpg"
     ],
     "description": "Elevate your workwear wardrobe with this elegant knee-length sheath dress. Features structured shoulders, subtle front pleats, and a matching fabric belt for a defined silhouette.",
     "sizes": ["S", "M", "L", "XL"],
@@ -52,9 +52,9 @@
     "name": "Aurelia Satin Slip",
     "price": 4500,
     "category": "evening",
-    "image": "assets/images/evening_dress.png",
+    "image": "assets/images/evening_dress.jpg",
     "gallery": [
-      "assets/images/evening_dress.png"
+      "assets/images/evening_dress.jpg"
     ],
     "description": "A stunning floor-length cowl-neck evening gown in luxurious heavy-weight satin. Features a daring high thigh slit and adjustable cross-back spaghetti straps.",
     "sizes": ["S", "M", "L"],
@@ -68,9 +68,9 @@
     "name": "Clara Lace Occasion Dress",
     "price": 4900,
     "category": "occasion",
-    "image": "assets/images/occasion_dress.png",
+    "image": "assets/images/occasion_dress.jpg",
     "gallery": [
-      "assets/images/occasion_dress.png"
+      "assets/images/occasion_dress.jpg"
     ],
     "description": "A breathtaking lace occasion dress designed for weddings, galas, and special milestones. Features intricate gold embroidery over a soft blush tulle overlay.",
     "sizes": ["S", "M", "L", "XL"],
@@ -84,9 +84,9 @@
     "name": "Zahara Ankara Shift",
     "price": 3000,
     "category": "traditional",
-    "image": "assets/images/traditional_dress.png",
+    "image": "assets/images/traditional_dress.jpg",
     "gallery": [
-      "assets/images/traditional_dress.png"
+      "assets/images/traditional_dress.jpg"
     ],
     "description": "A modern everyday shift dress featuring eye-catching Ankara border prints. Effortless style combined with premium comfort. Includes functional side pockets.",
     "sizes": ["S", "M", "L", "XL", "XXL", "3XL"],
@@ -100,9 +100,9 @@
     "name": "Vesper Velvet Midi",
     "price": 4200,
     "category": "evening",
-    "image": "assets/images/evening_dress.png",
+    "image": "assets/images/evening_dress.jpg",
     "gallery": [
-      "assets/images/evening_dress.png"
+      "assets/images/evening_dress.jpg"
     ],
     "description": "A plush, form-fitting stretch velvet midi dress with an off-the-shoulder sweetheart neckline. Perfect for cold evenings and dinner dates.",
     "sizes": ["S", "M", "L", "XL"],
@@ -116,9 +116,9 @@
     "name": "Seraphina Sunburst Maxi",
     "price": 5200,
     "category": "occasion",
-    "image": "assets/images/hero_dress.png",
+    "image": "assets/images/hero_dress.jpg",
     "gallery": [
-      "assets/images/hero_dress.png"
+      "assets/images/hero_dress.jpg"
     ],
     "description": "The ultimate showstopper maxi dress. Featuring a sunburst pleated bodice and a tiered flowing skirt that moves beautifully with every step.",
     "sizes": ["S", "M", "L", "XL"],

@@ -3,7 +3,7 @@
 > **Elegance, Delivered.**
 > A modern, mobile-first marketing and catalog website for *Everything by V* — a Kenyan micro-business selling women's dresses via WhatsApp and Instagram.
 
-![Everything by V](assets/images/hero_dress.png)
+![Everything by V](assets/images/hero_dress.jpg)
 
 ---
 
@@ -195,7 +195,7 @@ When the business owner provides real assets, replace the following:
 3. Add multiple gallery images per product by populating the `gallery` array in each product object
 
 ### Owner Bio & Photos
-- Replace `assets/images/owner_styling.png` with a real portrait
+- Replace `assets/images/owner_styling.jpg` with a real portrait
 - Edit the story text in `about.html` (search for `Meet V —`)
 
 ### Logo
